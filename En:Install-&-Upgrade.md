@@ -5,7 +5,7 @@
 3. Mount the microSD in a computer. If we just flashed it, depending on the operating system, it may be necessary to remove it from the reader and reinsert it. In Windows, one of the two partitions containing the card will be mounted and the other will give an error. The error is normal since the second partition is Linux type.
 4. Place the kernel suitable to the console model. This can be done in several ways depending on the PC operating system.
 
-#### Windows
+### Windows
 
 1. Open the `select_kernel.bat` script on the partition mounted correctly, by double clicking on it.
 
@@ -19,7 +19,7 @@
 
     ![Win selector script 3](images/win_selector_script3.png)
 
-#### Linux
+### Linux
 
 1. Open a terminal and change the current directory to the path corresponding to partition 1 of the card (we can find out the mount point on our system with the `df` command). From that directory run the command `bash select_kernel.sh`.
 
@@ -33,7 +33,7 @@
 
     ![Linux selector script 3](images/linux_selector_script3.png)
 
-#### Any system
+### Any system
 
 There is a third method valid for any operating system (Windows, Linux, Mac). The idea is to view partition 1 of the card with a file explorer and manually copy the two files in the directory corresponding to our console model to the root of that partition. Being a FAT32 partition, there should be no problem accessing the files from any system. Click on the following thumbnail to see a small video.
 

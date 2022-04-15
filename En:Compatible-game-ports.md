@@ -37,9 +37,10 @@ Just because it's one of the first games I ever played.  I like the improved gra
 # All Working Ports  - 161 games so far
 
 With thanks to:
-@JORGETECH - View his spreadsheet with all ports tested [HERE](https://github.com/JORGETECH/od-beta-ports-compat-list-spreadsheet)
-@Juanmote - View his list of the working ports he's found [HERE](https://github.com/eduardofilo/RG350_adam_image/discussions/191#discussioncomment-2360523)
-@a-dekker - Has recompiled several games for ODBeta [HERE](https://github.com/a-dekker/repackaged-opks/branches/active)
+
+* @JORGETECH - View his spreadsheet with all ports tested [HERE](https://github.com/JORGETECH/od-beta-ports-compat-list-spreadsheet)
+* @Juanmote - View his list of the working ports he's found [HERE](https://github.com/eduardofilo/RG350_adam_image/discussions/191#discussioncomment-2360523)
+* @a-dekker - Has recompiled several games for ODBeta [HERE](https://github.com/a-dekker/repackaged-opks/branches/active)
 
 Many of the games were found thanks to the following repositories:
 [retrogamehandheld - Jakz](https://github.com/retrogamehandheld/OpenDingux)

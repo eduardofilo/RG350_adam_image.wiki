@@ -4,7 +4,7 @@ por @neilswann80
 
 Una lista de mis ports independientes favoritos que juego regularmente y funcionan bien en la imagen Adán; y debajo una lista creciente de ports de juegos que también se ha confirmado que funcionan.
 
-Si tienes sugerencias para otros ports compatible que no aparezcan en la lista, indica los enlaces a ellos en la Discussion #191 por favor.
+Si tienes sugerencias para otros ports compatible que no aparezcan en la lista, indica los enlaces a ellos en la Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191) por favor.
 
 ***TRUCO: Para todos los ports que requieren la colocación de datos del juego en el directorio home `/media/data/local/home/`, los directorios pueden ser instalados en la tarjeta interna y enlazados con un symlink al directorio. Es mucho más rápido restaurar los enlaces simbólicos después de un re-flash que todos los archivos del juego y los savegames, etc.***
 </p></details>
@@ -138,7 +138,7 @@ Muchos de los juegos fueron encontrados gracias a los siguientes repositorios:
 1.    [Mr. Drillux](https://github.com/jbanes/rs97-mrdrillux/releases/download/v1.1/mrdrillux.opk)
 1.    [Mr. Sitwell in Turbo WC Magical Adventure](https://github.com/a-dekker/repackaged-opks/raw/geca_games/Sitwell.opk)
 1.    [nCrafti](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/ncrafti_gcw0.opk)
-1.    [Nicky Boum](https://github.com/a-dekker/repackaged-opks/raw/nicky_boum/nicky_boum.opk)  - copy game data (*.BLK *.CDG *.REF *.SPR *.SQX) to `~/.nicky_boum/data`
+1.    [Nicky Boum](https://github.com/a-dekker/repackaged-opks/raw/nicky_boum/nicky_boum.opk)  - copiar datafiles (*.BLK *.CDG *.REF *.SPR *.SQX) a `~/.nicky_boum/data`
 1.    [nKaruga](https://github.com/gameblabla/nKaruga/releases)
 1.    [Noiz2sa](https://pdroms.de/?__df=2b0a0c1f5716043a13544b553a4d2226323a3f00170a4c4b1f0c151b191b565657521b191b5055525d56)
 1.    [NXEngine](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/NXEngine.opk)  - port de: Cave Story
@@ -218,4 +218,4 @@ Muchos de los juegos fueron encontrados gracias a los siguientes repositorios:
 1.    [Zelda 3 - Time to Triumph](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Time%20to%20Triumph%20.opk)
 1.    [Zelda - Navi's Quest - v1.6](https://github.com/a-dekker/repackaged-opks/raw/Zelda-NSQ/Zelda%20-%20Navi's%20Quest%201.6.opk)
 
-***Si tienes sugerencias para otros ports compatibles que no aparecen en la lista, por favor indica los enlaces a los mismos en la Discussion #191.***
+***Si tienes sugerencias para otros ports compatibles que no aparecen en la lista, por favor indica los enlaces a los mismos en la Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191)***

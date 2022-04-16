@@ -1,3 +1,5 @@
+by @neilswann80
+
 <details><summary>Introducción - click para expandir/colapsar</summary><p>
 
 Una lista de mis ports independientes favoritos que juego regularmente y funcionan bien en la imagen Adán; y debajo una lista creciente de ports de juegos que también se ha confirmado que funcionan.

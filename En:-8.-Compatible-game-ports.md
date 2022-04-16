@@ -217,4 +217,4 @@ Many of the games were found thanks to the following repositories:
 1.    [Zelda 3 - Time to Triumph](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Time%20to%20Triumph%20.opk)
 1.    [Zelda - Navi's Quest - v1.6](https://github.com/a-dekker/repackaged-opks/raw/Zelda-NSQ/Zelda%20-%20Navi's%20Quest%201.6.opk)
 
-***If you have suggestions for other compatible ports not already listed, please add links to them in Discussion #191.***
+***If you have suggestions for other compatible ports not already listed, please add links to them in Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191)***

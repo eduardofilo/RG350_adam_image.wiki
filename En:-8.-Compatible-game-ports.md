@@ -60,12 +60,14 @@ Many of the games were found thanks to the following repositories:
 1.    [Apricots](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Apricots.opk)
 1.    [Arkanoid](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Arkanoid.opk)
 1.    [Art Shot](https://github.com/a-dekker/repackaged-opks/raw/geca_games/ArtShot.opk)
+1.    [BallOmania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/ballomania.opk)
 1.    [Bathyscaphe - 20191114](https://github.com/RafaVico/RG350_APPREPOSITORY/blob/master/Games/batiscafo_20191114.opk)  - Submarine game
 1.    [Bermuda Syndrome](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Bermuda%20Syndrome.opk)  - Place game data in `~/.bermudasyndrome/DATA` and for music see [THIS](https://github.com/eduardofilo/RG350_adam_image/files/8407368/Bemuda_Syndrome_music.txt)
 1.    [Biniax2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Biniax2.opk)
 1.    [Blob Wars Metal - Blob Solid](https://drive.google.com/file/d/0BwYi4RGX-HSaZ08xb3QtRjYxTVE/edit)
 1.    [Blockling](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockling.opk)
 1.    [Blockrage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockrage.opk)
+1.    [Brickomania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/brickomania.opk)
 1.    [Cannonball - aka OutRun](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Cannonball.opk)  - insert TOS OutRun (sitdown/upright, Rev B) into `~/.cannonball/rom`
 1.    [Cannon Fodder](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Cannonfodder.opk)
 1.    [Cave Story](https://github.com/retrofw/cavestory/releases/download/2020-01-15/cavestory.opk)
@@ -105,6 +107,7 @@ Many of the games were found thanks to the following repositories:
 1.    [Hardcore fight](https://github.com/a-dekker/repackaged-opks/raw/geca_games/HardcoreFight.opk)
 1.    [Hase](http://ziz.openhandhelds.org/hase/hase.opk)
 1.    [Heart of Darkness](https://github.com/eduardofilo/RG350_adam_image/files/8283080/Heart.opk.zip) - copy game files (hod.paf, setup.dat and all files ending *.dem, *.lvl, *.sss, *.mst)  to `~/hode`
+1.    [Heart of The Alien - Redux](https://github.com/a-dekker/repackaged-opks/raw/hota/hota.opk)
 1.    [Hex-A-Hop](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Hex-A-Hop.opk)
 1.    [Hexen II](https://github.com/JohnnyonFlame/gcw0-hexen2/releases)  - copy game data (Config.cfg, pak0.pak, pak1.pak, PROGS.DAT, PROGS2.DAT, Strings.txt) to `~/.hexen2/data1`
 1.    [Hocoslamfy (Flappy Bird clone)](https://github.com/fgl82/hocoslamfy/releases/download/RG350-1.1/hocoslamfy-od.opk)
@@ -134,6 +137,7 @@ Many of the games were found thanks to the following repositories:
 1.    [Mr. Drillux](https://github.com/jbanes/rs97-mrdrillux/releases/download/v1.1/mrdrillux.opk)
 1.    [Mr. Sitwell in Turbo WC Magical Adventure](https://github.com/a-dekker/repackaged-opks/raw/geca_games/Sitwell.opk)
 1.    [nCrafti](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/ncrafti_gcw0.opk)
+1.    [Nicky Boum](https://github.com/a-dekker/repackaged-opks/raw/nicky_boum/nicky_boum.opk)  - copy game data (*.BLK *.CDG *.REF *.SPR *.SQX) to `~/.nicky_boum/data`
 1.    [nKaruga](https://github.com/gameblabla/nKaruga/releases)
 1.    [Noiz2sa](https://pdroms.de/?__df=2b0a0c1f5716043a13544b553a4d2226323a3f00170a4c4b1f0c151b191b565657521b191b5055525d56)
 1.    [NXEngine](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/NXEngine.opk)  - duplicate of: Cave Story

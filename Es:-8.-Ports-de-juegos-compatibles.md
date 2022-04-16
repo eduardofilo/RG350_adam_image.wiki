@@ -14,9 +14,9 @@ Si tienes sugerencias para otros ports compatible que no aparezcan en la lista, 
 [Tomb Raider - OpenLara](https://github.com/plrguez/OpenLara/releases)
 Colocar datafiles en: `/media/sdcard/OpenLara` (también el directorio savegame)
 > Android/PC/PSX/Saturn Data Files: `/media/sdcard/OpenLara/DATA/`
-> Optional - PSX/Saturn Load Screen Images: `/media/sdcard/OpenLara/{BINDATA or DECDATA or DELDATA}/`
-> Optional - PC FMV Files: `/media/sdcard/OpenLara/FMV/`
-> Optional - PC/PS1/Saturn Audio Files: `/media/sdcard/OpenLara/audio/` (con nombre track_XX.ogg, desde 02 a 60)
+> Opcional - PSX/Saturn Load Screen Images: `/media/sdcard/OpenLara/{BINDATA or DECDATA or DELDATA}/`
+> Opcional - PC FMV Files: `/media/sdcard/OpenLara/FMV/`
+> Opcional - PC/PS1/Saturn Audio Files: `/media/sdcard/OpenLara/audio/` (con nombre track_XX.ogg, desde 02 a 60)
 
 [Diablo - DevilutionX](https://github.com/diasurgical/devilutionX/releases)
 Colocar datafiles en ***(diabdat.mpq)*** en: `/media/data/local/home/.local/share/diasurgical/devilution` (también el directorio savegame)
@@ -77,8 +77,8 @@ Muchos de los juegos fueron encontrados gracias a los siguientes repositorios:
 1.    [Commander Genius - 1.8.3-v2](https://github.com/goldmojo/Commander-Genius/releases/download/v1.8.3-v2_rg350/cgenius-1.8.3-v2.opk)
 1.    [Coppergreen](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Coppergreen.opk)
 1.    [Deadly Eye](https://github.com/a-dekker/repackaged-opks/raw/geca_games/DeadlyEye.opk)
-1.    [Descent 1 Rebirth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Descent%201%20Rebirth.opk)  - (Optional) Descent 1 Data Files `~/.d1x-rebirth` se utilizarán los ficheros Shareware que van incluidos si no se encuentran datafiles instalados manualmente.
-1.    [Descent 2 Rebirth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Descent%202%20Rebirth.opk)  - (Optional) Descent 2 Data Files `~/.d2x-rebirth` se utilizarán los ficheros Shareware que van incluidos si no se encuentran datafiles instalados manualmente.
+1.    [Descent 1 Rebirth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Descent%201%20Rebirth.opk)  - (Opcional) Descent 1 Data Files `~/.d1x-rebirth` se utilizarán los ficheros Shareware que van incluidos si no se encuentran datafiles instalados manualmente.
+1.    [Descent 2 Rebirth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Descent%202%20Rebirth.opk)  - (Opcional) Descent 2 Data Files `~/.d2x-rebirth` se utilizarán los ficheros Shareware que van incluidos si no se encuentran datafiles instalados manualmente.
 1.    [Devilutionx - aka Diablo](https://github.com/diasurgical/devilutionX/releases/download/1.3.0/devilutionx-rg350.opk)  - copiar datafiles (diabdat.mpq) a: `~/.local/share/diasurgical/devilution`
 1.    [Digger](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Digger.opk)
 1.    [Dink Smallwood](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/dinksmallwood.opk)

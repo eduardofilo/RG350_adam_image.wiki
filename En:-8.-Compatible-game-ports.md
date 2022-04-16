@@ -1,3 +1,5 @@
+by @neilswann80
+
 <details><summary>Introduction - click to expand/collapse</summary><p>
 
 A list of my favourite standalone ports that I play regularly and work well on the Adam Image; and below that a growing list of game ports that have also been confirmed as working.

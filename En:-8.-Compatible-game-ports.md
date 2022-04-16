@@ -2,7 +2,7 @@
 
 A list of my favourite standalone ports that I play regularly and work well on the Adam Image; and below that a growing list of game ports that have also been confirmed as working.
 
-If you have suggestions for other compatible ports not already listed, please add links to them in a reply.
+If you have suggestions for other compatible ports not already listed, please add links to them in Discussion #191.
 
 ***TIP: For all ports that require game data placing in the home directory `/media/data/local/home/`, the directories can be moved to your rom sdcard and replaced with a symlink to the directory.  It's far quicker to restore the symlinks after a re-flash than all the game files and savegames etc***
 </p></details>

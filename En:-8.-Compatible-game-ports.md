@@ -1,4 +1,4 @@
-With thanks to [JORGETECH](https://github.com/JORGETECH), [Juanmote](https://github.com/Juanmote) & [a-dekker](https://github.com/a-dekker) for all your work in testing and recompiling these ports.<br>
+With thanks to [JORGETECH](https://github.com/JORGETECH), [Juanmote](https://github.com/Juanmote) & [a-dekker](https://github.com/a-dekker) for all their work in testing and recompiling these ports.<br>
 Many of the games were found thanks to the repositories of [Jakz](https://github.com/retrogamehandheld/OpenDingux), [SeongGino](https://github.com/SeongGino/RetroGame350-AppRepo) & [RafaVico](https://github.com/RafaVico/RG350_APPREPOSITORY/tree/master/Games)
 
 ***If you have suggestions for other compatible ports not already listed, please add links to them in Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191)***

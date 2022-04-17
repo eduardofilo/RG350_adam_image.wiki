@@ -153,6 +153,7 @@ Place game data in: `/media/sdcard/OpenLara` (also the savegame directory)
 > Optional - PC FMV Files: `/media/sdcard/OpenLara/FMV/`<br>
 > Optional - PC/PS1/Saturn Audio Files: `/media/sdcard/OpenLara/audio/` (labeled track_XX.ogg, from 02 to 60)
 </p></details>
+
 1.    [OpenTitus - aka Titus the Fox](https://drive.google.com/file/d/0BwYi4RGX-HSabWNXbF9YSHZOY2s/edit?usp=sharing)  - copy [game data](https://abandonwaregames.net/download.php?game=titus%20the%20fox&os=pc&sid=0&uuid=) to data to `~/.titus`
 1.    [OpenTyrian](https://github.com/a-dekker/repackaged-opks/raw/OpenTyrian-ODBeta-RG350M/Open%20Tyrian.opk)  - On 1st run fix the display by selecting: `OpenTyrian -> Scaler: hq2x`
 1.    [Overheated](https://github.com/a-dekker/repackaged-opks/raw/overheated/overheated.opk)

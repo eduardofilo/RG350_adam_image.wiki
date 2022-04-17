@@ -1,54 +1,7 @@
-by @neilswann80
+With thanks to JORGETECH, Juanmote & a-dekker for al your work in testing and recompiling these ports.
+Many of the games were found thanks to the repositories of [Jakz](https://github.com/retrogamehandheld/OpenDingux),[SeongGino](https://github.com/SeongGino/RetroGame350-AppRepo) & [RafaVico](https://github.com/RafaVico/RG350_APPREPOSITORY/tree/master/Games)
 
-<details><summary>Introduction - click to expand/collapse</summary><p>
-
-A list of my favourite standalone ports that I play regularly and work well on the Adam Image; and below that a growing list of game ports that have also been confirmed as working.
-
-If you have suggestions for other compatible ports not already listed, please add links to them in Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191)
-
-***TIP: For all ports that require game data placing in the home directory `/media/data/local/home/`, the directories can be moved to your rom sdcard and replaced with a symlink to the directory.  It's far quicker to restore the symlinks after a re-flash than all the game files and savegames etc***
-</p></details>
-
-<details><summary>Recommended Ports - click to expand/collapse</summary><p>
-
-[Tomb Raider - OpenLara](https://github.com/plrguez/OpenLara/releases)
-Place game data in: `/media/sdcard/OpenLara` (also the savegame directory)
-> Android/PC/PSX/Saturn Data Files: `/media/sdcard/OpenLara/DATA/`<br>
-> Optional - PSX/Saturn Load Screen Images: `/media/sdcard/OpenLara/{BINDATA or DECDATA or DELDATA}/`<br>
-> Optional - PC FMV Files: `/media/sdcard/OpenLara/FMV/`<br>
-> Optional - PC/PS1/Saturn Audio Files: `/media/sdcard/OpenLara/audio/` (labeled track_XX.ogg, from 02 to 60)
-
-[Diablo - DevilutionX](https://github.com/diasurgical/devilutionX/releases)
-Place game data ***(diabdat.mpq)*** in: `/media/data/local/home/.local/share/diasurgical/devilution` (also the savegame directory)
-TIP: To automate savegame backup, add this line to PY Backup's config file: `Diablo,True,/media/data/local/home/.local/share/diasurgical/devilution`
-
-[Duke Nukem - EDuke32](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/EDuke32.opk)
-Place game data ***(duke3d.grp)*** in: `/media/data/local/home/.eduke32`
-Here's a config file [eduke32.cfg](https://github.com/eduardofilo/RG350_adam_image/files/8250402/eduke32.cfg.txt) for button mapping (works on my RG350M).  Just remove the `.txt` from the end of the filename.
-
-[Super Mario 64 - sm64-port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)
-Follow @retrogamecorps guide to create `sm64-port.opk` from your own copy of the game.
-Savegame directory: `/media/data/local/home/.sm64-port`
-TIP: To automate savegame backup, add this line to PY Backup's config file:
-`SM64,True,/media/data/local/home/.sm64-port`
-
-[Manic Miner](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Manic%20Miner)
-Just because it's one of the first games I ever played.  I like the improved graphics and audio of this port, it also plays slightly faster which is a challenge.
-</p></details>
-
-# All Working Ports  - 165 games so far
-
-With thanks to:
-
-* @JORGETECH - View his spreadsheet with all ports tested [HERE](https://github.com/JORGETECH/od-beta-ports-compat-list-spreadsheet)
-* @Juanmote - View his list of the working ports he's found [HERE](https://github.com/eduardofilo/RG350_adam_image/discussions/191#discussioncomment-2360523)
-* @a-dekker - Has recompiled several games for ODBeta [HERE](https://github.com/a-dekker/repackaged-opks/branches/active)
-
-Many of the games were found thanks to the following repositories:
-
-* [retrogamehandheld - Jakz](https://github.com/retrogamehandheld/OpenDingux)
-* [SeongGino](https://github.com/SeongGino/RetroGame350-AppRepo)
-* [RafaVico](https://github.com/RafaVico/RG350_APPREPOSITORY/tree/master/Games)
+***If you have suggestions for other compatible ports not already listed, please add links to them in Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191)***
 
 `~/` refers to the home directory, i.e `/media/data/local/home/` - Preview images for nearly all of the games can be found [HERE](https://github.com/neilswann80/RG350_adam_image/raw/master/previews.zip)
 1.    [Abbaye des Morts - aka Abbey of the Dead](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abbaye%20des%20Morts.opk) 
@@ -216,5 +169,3 @@ Many of the games were found thanks to the following repositories:
 1.    [Zelda 2 - Onilink Begins](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Onilink%20Begins.opk)
 1.    [Zelda 3 - Time to Triumph](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Time%20to%20Triumph%20.opk)
 1.    [Zelda - Navi's Quest - v1.6](https://github.com/a-dekker/repackaged-opks/raw/Zelda-NSQ/Zelda%20-%20Navi's%20Quest%201.6.opk)
-
-***If you have suggestions for other compatible ports not already listed, please add links to them in Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191)***

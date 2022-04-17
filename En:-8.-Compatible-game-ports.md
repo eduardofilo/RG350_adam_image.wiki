@@ -24,7 +24,7 @@ TIP: To automate savegame backup, add this line to PY Backup's config file: `Dia
 
 [Duke Nukem - EDuke32](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/EDuke32.opk)
 Place game data ***(duke3d.grp)*** in: `/media/data/local/home/.eduke32`
-Here's a config file 1.    [eduke32.cfg](https://github.com/eduardofilo/RG350_adam_image/files/8250402/eduke32.cfg.txt) for button mapping (works on my RG350M).  Just remove the `.txt` from the end of the filename.
+Here's a config file [eduke32.cfg](https://github.com/eduardofilo/RG350_adam_image/files/8250402/eduke32.cfg.txt) for button mapping (works on my RG350M).  Just remove the `.txt` from the end of the filename.
 
 [Super Mario 64 - sm64-port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)
 Follow @retrogamecorps guide to create `sm64-port.opk` from your own copy of the game.

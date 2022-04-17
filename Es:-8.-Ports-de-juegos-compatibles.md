@@ -13,9 +13,9 @@ Si tienes sugerencias para otros ports compatible que no aparezcan en la lista, 
 
 [Tomb Raider - OpenLara](https://github.com/plrguez/OpenLara/releases)
 Colocar datafiles en: `/media/sdcard/OpenLara` (también el directorio savegame)
-> Android/PC/PSX/Saturn Data Files: `/media/sdcard/OpenLara/DATA/`
-> Opcional - PSX/Saturn Load Screen Images: `/media/sdcard/OpenLara/{BINDATA or DECDATA or DELDATA}/`
-> Opcional - PC FMV Files: `/media/sdcard/OpenLara/FMV/`
+> Android/PC/PSX/Saturn Data Files: `/media/sdcard/OpenLara/DATA/`<br>
+> Opcional - PSX/Saturn Load Screen Images: `/media/sdcard/OpenLara/{BINDATA or DECDATA or DELDATA}/`<br>
+> Opcional - PC FMV Files: `/media/sdcard/OpenLara/FMV/`<br>
 > Opcional - PC/PS1/Saturn Audio Files: `/media/sdcard/OpenLara/audio/` (con nombre track_XX.ogg, desde 02 a 60)
 
 [Diablo - DevilutionX](https://github.com/diasurgical/devilutionX/releases)

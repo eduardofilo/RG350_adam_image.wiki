@@ -10,19 +10,19 @@ Preview images for nearly all of the games can be found [HERE](https://github.co
 1.    [Abu Simbel Profanation Deluxe](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abu%20Simbel%20Profanation%20Deluxe.opk)
 1.    [Airball](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Airball.opk)
 1.    [Alter Ego](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Alter%20Ego.opk)
-1.    [Another World](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/AnotherWorld.opk)  - copy MEMLIST.BIN and all BANK* files to `~/.aw`
+1.    [Another World](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/AnotherWorld.opk)  - copy game data (MEMLIST.BIN and all BANK* files) to `~/.aw`
 1.    [Apricots](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Apricots.opk)
 1.    [Arkanoid](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Arkanoid.opk)
 1.    [Art Shot](https://github.com/a-dekker/repackaged-opks/raw/geca_games/ArtShot.opk)
 1.    [BallOmania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/ballomania.opk)
 1.    [Bathyscaphe - 20191114](https://github.com/RafaVico/RG350_APPREPOSITORY/blob/master/Games/batiscafo_20191114.opk)  - Submarine game
-1.    [Bermuda Syndrome](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Bermuda%20Syndrome.opk)  - Place game data in `~/.bermudasyndrome/DATA` and for music see [THIS](https://github.com/eduardofilo/RG350_adam_image/files/8407368/Bemuda_Syndrome_music.txt)
+1.    [Bermuda Syndrome](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Bermuda%20Syndrome.opk)  - copy game data to `~/.bermudasyndrome/DATA` and for music see [THIS](https://github.com/eduardofilo/RG350_adam_image/files/8407368/Bemuda_Syndrome_music.txt)
 1.    [Biniax2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Biniax2.opk)
 1.    [Blob Wars Metal - Blob Solid](https://drive.google.com/file/d/0BwYi4RGX-HSaZ08xb3QtRjYxTVE/edit)
 1.    [Blockling](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockling.opk)
 1.    [Blockrage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockrage.opk)
 1.    [Brickomania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/brickomania.opk)
-1.    [Cannonball - aka OutRun](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Cannonball.opk)  - insert TOS OutRun (sitdown/upright, Rev B) into `~/.cannonball/rom`
+1.    [Cannonball - aka OutRun](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Cannonball.opk)  - copy game data `TOS OutRun (sitdown/upright, Rev B)` to `~/.cannonball/rom`
 1.    [Cannon Fodder](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Cannonfodder.opk)
 1.    [Cave Story](https://github.com/retrofw/cavestory/releases/download/2020-01-15/cavestory.opk)
 1.    [C-Dogs SDL](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/C-Dogs%20SDL.opk)
@@ -46,7 +46,7 @@ Preview images for nearly all of the games can be found [HERE](https://github.co
 1.    [Evil Australians](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Evil%20Australians.opk)
 1.    [Falling Time](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Falling%20Time.opk)
 1.    [Finite](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Finite.opk)
-1.    [Free Heroes 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Free%20Heroes%202.opk)  - copy the original data *.agg files to `~/.fheroes2/data` and map *.mp2 files to `~/.fheroes/maps`
+1.    [Free Heroes 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Free%20Heroes%202.opk)  - copy game data (all *.agg files) to `~/.fheroes2/data` and maps (all *.mp2 files) to `~/.fheroes/maps`
 1.    [FreeBlocks](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/FreeBlocks.opk)
 1.    [FreeDink](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/freedink.opk)  - duplicate of: Dink Smallwood
 1.    [FreeDoom](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/FreeDoom.opk)
@@ -60,7 +60,7 @@ Preview images for nearly all of the games can be found [HERE](https://github.co
 1.    [Hamsters Escape](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/HamstersEscape.opk)
 1.    [Hardcore fight](https://github.com/a-dekker/repackaged-opks/raw/geca_games/HardcoreFight.opk)
 1.    [Hase](http://ziz.openhandhelds.org/hase/hase.opk)
-1.    [Heart of Darkness](https://github.com/eduardofilo/RG350_adam_image/files/8283080/Heart.opk.zip) - copy game files (hod.paf, setup.dat and all files ending *.dem, *.lvl, *.sss, *.mst)  to `~/hode`
+1.    [Heart of Darkness](https://github.com/eduardofilo/RG350_adam_image/files/8283080/Heart.opk.zip) - copy game data (hod.paf, setup.dat and all files ending *.dem, *.lvl, *.sss, *.mst)  to `~/hode`
 1.    [Heart of The Alien - Redux](https://github.com/a-dekker/repackaged-opks/raw/hota/hota.opk)
 1.    [Hex-A-Hop](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Hex-A-Hop.opk)
 1.    [Hexen II](https://github.com/JohnnyonFlame/gcw0-hexen2/releases)  - copy game data (Config.cfg, pak0.pak, pak1.pak, PROGS.DAT, PROGS2.DAT, Strings.txt) to `~/.hexen2/data1`
@@ -98,9 +98,9 @@ Preview images for nearly all of the games can be found [HERE](https://github.co
 1.    [Odamex](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/odamex.opk)
 1.    [Open Sonic](https://github.com/a-dekker/repackaged-opks/raw/some_more_odbeta_fixed/opensonic.opk)  - For RG350M users: set the resolution to "normal" in the options menu.
 1.    [OpenBOR - 3.0_r4165](https://drive.google.com/file/d/0BwYi4RGX-HSaNXZSWWJONktXS3c/view?resourcekey=0-PurgPpTvJb0g1mK0u0BSWg)  - copy OpenBOR Pak Files into `/usr/local/share/OpenBOR/Paks/`
-1.    [OpenJazz - aka Jazz Jackrabbit](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/OpenJazz.opk)  - Place game data into `~/.openjazz` all filenames in uppercase except music files `*.psm` which have to be lowercase
-1.    [OpenLara - aka Tomb Raider](https://github.com/plrguez/OpenLara/releases/download/20220201-od-v1.0.2/OpenLara_gles2.opk)  - Place game data in: `/media/sdcard/OpenLara`<br>    <details><summary>Game Data</summary><p>Android/PC/PSX/Saturn Data Files: `/media/sdcard/OpenLara/DATA/`<br>Optional - PSX/Saturn Load Screen Images: `/media/sdcard/OpenLara/{BINDATA or DECDATA or DELDATA}/`<br>Optional - PC FMV Files: `/media/sdcard/OpenLara/FMV/`<br>Optional - PC/PS1/Saturn Audio Files: `/media/sdcard/OpenLara/audio/` (labeled track_XX.ogg, from 02 to 60)</p></details>
-1.    [OpenTitus - aka Titus the Fox](https://drive.google.com/file/d/0BwYi4RGX-HSabWNXbF9YSHZOY2s/edit?usp=sharing)  - copy [game data](https://abandonwaregames.net/download.php?game=titus%20the%20fox&os=pc&sid=0&uuid=) to data to `~/.titus`
+1.    [OpenJazz - aka Jazz Jackrabbit](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/OpenJazz.opk)  - copy game data to `~/.openjazz` filenames in uppercase except music files `*.psm` which are lowercase
+1.    [OpenLara - aka Tomb Raider](https://github.com/plrguez/OpenLara/releases/download/20220201-od-v1.0.2/OpenLara_gles2.opk)  - copy game data to `/media/sdcard/OpenLara`<br>    <details><summary>Game Data</summary><p>Android/PC/PSX/Saturn Data Files: `/media/sdcard/OpenLara/DATA/`<br>Optional - PSX/Saturn Load Screen Images: `/media/sdcard/OpenLara/{BINDATA or DECDATA or DELDATA}/`<br>Optional - PC FMV Files: `/media/sdcard/OpenLara/FMV/`<br>Optional - PC/PS1/Saturn Audio Files: `/media/sdcard/OpenLara/audio/` (labeled track_XX.ogg, from 02 to 60)</p></details>
+1.    [OpenTitus - aka Titus the Fox](https://drive.google.com/file/d/0BwYi4RGX-HSabWNXbF9YSHZOY2s/edit?usp=sharing)  - copy [game data](https://abandonwaregames.net/download.php?game=titus%20the%20fox&os=pc&sid=0&uuid=) to `~/.titus`
 1.    [OpenTyrian](https://github.com/a-dekker/repackaged-opks/raw/OpenTyrian-ODBeta-RG350M/Open%20Tyrian.opk)  - On 1st run fix the display by selecting: `OpenTyrian -> Scaler: hq2x`
 1.    [Overheated](https://github.com/a-dekker/repackaged-opks/raw/overheated/overheated.opk)
 1.    [Passage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Passage.opk)
@@ -111,7 +111,7 @@ Preview images for nearly all of the games can be found [HERE](https://github.co
 1.    [Puzzletube](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Puzzletube.opk)
 1.    [QuarterMaster](https://github.com/hi-ban/quartermaster/releases)
 1.    [Ranita (Frogger like game)](https://www.mediafire.com/file/gd6yw4d3hsd9sxc/Ranita.opk/file)
-1.    [REminiscence - aka Flashback](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/REminiscence.opk)  - copy game files to `~/.REminiscence/data`
+1.    [REminiscence - aka Flashback](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/REminiscence.opk)  - copy game data to `~/.REminiscence/data`
 1.    [Ri-Li](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Ri-Li.opk)
 1.    [Roadfighter](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/roadfighter.opk)
 1.    [Rock Rain 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Rock%20Rain%202.opk)
@@ -158,7 +158,7 @@ Preview images for nearly all of the games can be found [HERE](https://github.co
 1.    [UMG Demo](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/UMG%20Demo.opk)
 1.    [Vectoroids](https://github.com/a-dekker/repackaged-opks/raw/vectoroids/vectoroids.opk)
 1.    [Vorton](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Vorton.opk)
-1.    [VVVVVV](https://github.com/jamesofarrell/VVVVVV/releases/download/1.0.0/vvvvvv.opk)  - Place [data.zip](https://thelettervsixtim.es/makeandplay/data.zip) into: `~/.local/share/VVVVVV/data.zip`
+1.    [VVVVVV](https://github.com/jamesofarrell/VVVVVV/releases/download/1.0.0/vvvvvv.opk)  - copy [data.zip](https://thelettervsixtim.es/makeandplay/data.zip) to `~/.local/share/VVVVVV/data.zip`
 1.    [Wetspot 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Wetspot%202.opk)
 1.    [Witching Hour](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Witching%20Hour.opk)
 1.    [Worship Vector](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Worship%20Vector.opk)

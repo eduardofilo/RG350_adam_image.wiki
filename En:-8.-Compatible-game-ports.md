@@ -3,8 +3,9 @@ Many of the games were found thanks to the repositories of [Jakz](https://github
 
 ***If you have suggestions for other compatible ports not already listed, please add links to them in Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191)***
 
+All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CRlbPN6IpFPgl?e=ERwRNh) as a further backup.  They can be downloaded separately or in bulk via this link.
+
 `~/` refers to the home directory, i.e `/media/data/local/home/`<br>
-Preview images for nearly all of the games can be found [HERE](https://github.com/neilswann80/RG350_adam_image/raw/master/previews.zip)
 1.    [Abbaye des Morts - aka Abbey of the Dead](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abbaye%20des%20Morts.opk) 
 1.    [Abbey of Crime, the - v1.0](https://github.com/Samuel85/Abbey/releases/download/RG350_v1.0/abbey_v1.0.opk)
 1.    [Abu Simbel Profanation Deluxe](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abu%20Simbel%20Profanation%20Deluxe.opk)
@@ -172,5 +173,3 @@ Preview images for nearly all of the games can be found [HERE](https://github.co
 1.    [Zelda 2 - Onilink Begins](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Onilink%20Begins.opk)
 1.    [Zelda 3 - Time to Triumph](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Time%20to%20Triumph%20.opk)
 1.    [Zelda - Navi's Quest - v1.6](https://github.com/a-dekker/repackaged-opks/raw/Zelda-NSQ/Zelda%20-%20Navi's%20Quest%201.6.opk)
-
-All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CRlbPN6IpFPgl?e=ERwRNh) as a further backup.  They can be downloaded separately or in bulk via this link.

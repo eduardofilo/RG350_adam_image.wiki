@@ -39,6 +39,7 @@ Todos los puertos se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4
 1.    [Devilutionx - aka Diablo](https://github.com/diasurgical/devilutionX/releases/download/1.3.0/devilutionx-rg350.opk)  - copiar datafiles (diabdat.mpq) a: `~/.local/share/diasurgical/devilution`
 1.    [Digger](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Digger.opk)
 1.    [Dink Smallwood](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/dinksmallwood.opk)
+1.    [DiviDead](https://gitlab.com/gameblabla/gameblabla-releases/-/raw/master/opk/gcw0/dividead_gcw0.opk?inline=false)
 1.    [DIV Frogger](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/DIV%20Frogger.opk)
 1.    [Dog Poo Game](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Dog%20Poo%20Game.opk)
 1.    [EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/raw/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)
@@ -64,6 +65,7 @@ Todos los puertos se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4
 1.    [Hase](http://ziz.openhandhelds.org/hase/hase.opk)
 1.    [Heart of Darkness](https://github.com/eduardofilo/RG350_adam_image/files/8283080/Heart.opk.zip) - copiar datafiles (hod.paf, setup.dat y todos los ficheros *.dem, *.lvl, *.sss, *.mst) a `~/hode`
 1.    [Heart of The Alien - Redux](https://github.com/a-dekker/repackaged-opks/raw/hota/hota.opk)
+1.    [Heboris](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/heboris_gcw0.opk)
 1.    [Hex-A-Hop](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Hex-A-Hop.opk)
 1.    [Hexen II](https://github.com/JohnnyonFlame/gcw0-hexen2/releases)  - copiar datafiles (Config.cfg, pak0.pak, pak1.pak, PROGS.DAT, PROGS2.DAT, Strings.txt) a `~/.hexen2/data1`
 1.    [Hocoslamfy (Flappy Bird clon)](https://github.com/fgl82/hocoslamfy/releases/download/RG350-1.1/hocoslamfy-od.opk)

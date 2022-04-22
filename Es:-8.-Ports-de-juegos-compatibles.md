@@ -1,57 +1,11 @@
-por @neilswann80
+Con agradecimiento para [JORGETECH](https://github.com/JORGETECH), [Juanmote](https://github.com/Juanmote) & [a-dekker](https://github.com/a-dekker) por todo su trabajo en probar y compilar estos juegos.<br>
+Muchos de los juegos fueron encontrados gracias a los siguientes repositorios de [Jakz](https://github.com/retrogamehandheld/OpenDingux), [SeongGino](https://github.com/SeongGino/RetroGame350-AppRepo) & [RafaVico](https://github.com/RafaVico/RG350_APPREPOSITORY/tree/master/Games)
 
-<details><summary>Introducción - click para expandir/colapsar</summary><p>
+***Si tienes sugerencias para otros ports compatibles que no aparecen en la lista, por favor indica los enlaces a los mismos en la Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191)***
 
-Una lista de mis ports independientes favoritos que juego regularmente y funcionan bien en la imagen Adán; y debajo una lista creciente de ports de juegos que también se ha confirmado que funcionan.
+Todos los puertos se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CRlbPN6IpFPgl?e=ERwRNh) como una copia de seguridad adicional. Se pueden descargar por separado o de forma masiva a través de este enlace.
 
-Si tienes sugerencias para otros ports compatible que no aparezcan en la lista, indica los enlaces a ellos en la Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191) por favor.
-
-***TRUCO: Para todos los ports que requieren la colocación de datos del juego en el directorio home `/media/data/local/home/`, los directorios pueden ser instalados en la tarjeta interna y enlazados con un symlink al directorio. Es mucho más rápido restaurar los enlaces simbólicos después de un re-flash que todos los archivos del juego y los savegames, etc.***
-</p></details>
-
-<details><summary>Ports Recomendados - click para expandir/colapsar</summary><p>
-
-[Tomb Raider - OpenLara](https://github.com/plrguez/OpenLara/releases)
-Colocar datafiles en: `/media/sdcard/OpenLara` (también el directorio savegame)
-> Android/PC/PSX/Saturn Data Files: `/media/sdcard/OpenLara/DATA/`<br>
-> Opcional - PSX/Saturn Load Screen Images: `/media/sdcard/OpenLara/{BINDATA or DECDATA or DELDATA}/`<br>
-> Opcional - PC FMV Files: `/media/sdcard/OpenLara/FMV/`<br>
-> Opcional - PC/PS1/Saturn Audio Files: `/media/sdcard/OpenLara/audio/` (con nombre track_XX.ogg, desde 02 a 60)
-
-[Diablo - DevilutionX](https://github.com/diasurgical/devilutionX/releases)
-Colocar datafiles en ***(diabdat.mpq)*** en: `/media/data/local/home/.local/share/diasurgical/devilution` (también el directorio savegame)
-TRUCO: Para automatizar el backup de savestates, añade esta línea al fichero de configuración de PY Backup:
-`Diablo,True,/media/data/local/home/.local/share/diasurgical/devilution`
-
-[Duke Nukem - EDuke32](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/EDuke32.opk)
-Colocar datafiles ***(duke3d.grp)*** en: `/media/data/local/home/.eduke32`
-Aquí hay un fichero de configuración [eduke32.cfg](https://github.com/eduardofilo/RG350_adam_image/files/8250402/eduke32.cfg.txt) para el mapeo de los controles (funciona en mi RG350M). Sólo borra el `.txt` del final del nombre del fichero.
-
-[Super Mario 64 - sm64-port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)
-Sigue la guía de @retrogamecorps para crear `sm64-port.opk` de tu copia personal del juego.
-Directorio de savestates: `/media/data/local/home/.sm64-port`
-TRUCO: Para automatizar el backup de savestates, añade esta línea al fichero de configuración de PY Backup:
-`SM64,True,/media/data/local/home/.sm64-port`
-
-[Manic Miner](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Manic%20Miner)
-Sólo porque es uno de los primeros juegos que jugué.  Me gustan los gráficos y el audio mejorados de este port, también se juega ligeramente más rápido, lo cual es un reto.
-</p></details>
-
-# Todos los ports funcionales - 167 juegos por ahora
-
-Con agradecimiento para:
-
-* @JORGETECH - Ver su hoja de cálculo con todos los ports probados [AQUÍ](https://github.com/JORGETECH/od-beta-ports-compat-list-spreadsheet)
-* @Juanmote - Ver su lista de los ports funcionales que él ha encontrado [AQUÍ](https://github.com/eduardofilo/RG350_adam_image/discussions/191#discussioncomment-2360523)
-* @a-dekker - Ha recompilado varios juegos para ODbeta [AQUÍ](https://github.com/a-dekker/repackaged-opks/branches/active)
-
-Muchos de los juegos fueron encontrados gracias a los siguientes repositorios:
-
-* [retrogamehandheld - Jakz](https://github.com/retrogamehandheld/OpenDingux)
-* [SeongGino](https://github.com/SeongGino/RetroGame350-AppRepo)
-* [RafaVico](https://github.com/RafaVico/RG350_APPREPOSITORY/tree/master/Games)
-
-`~/` se refiere al directorio home, es decir `/media/data/local/home/` - Imágenes de preview para casi todos los juegos pueden encontrarse  [AQUÍ](https://github.com/neilswann80/RG350_adam_image/raw/master/previews.zip)
+`~/` se refiere al directorio home, es decir `/media/data/local/home/`<br>
 1.    [Abbaye des Morts - aka Abbey of the Dead](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abbaye%20des%20Morts.opk) 
 1.    [Abbey of Crime, the - v1.0](https://github.com/Samuel85/Abbey/releases/download/RG350_v1.0/abbey_v1.0.opk)
 1.    [Abu Simbel Profanation Deluxe](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abu%20Simbel%20Profanation%20Deluxe.opk)
@@ -219,5 +173,3 @@ Muchos de los juegos fueron encontrados gracias a los siguientes repositorios:
 1.    [Zelda 2 - Onilink Begins](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Onilink%20Begins.opk)
 1.    [Zelda 3 - Time to Triumph](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Time%20to%20Triumph%20.opk)
 1.    [Zelda - Navi's Quest - v1.6](https://github.com/a-dekker/repackaged-opks/raw/Zelda-NSQ/Zelda%20-%20Navi's%20Quest%201.6.opk)
-
-***Si tienes sugerencias para otros ports compatibles que no aparecen en la lista, por favor indica los enlaces a los mismos en la Discussion [#191](https://github.com/eduardofilo/RG350_adam_image/discussions/191)***

@@ -174,4 +174,6 @@ Todos los puertos se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4
 1.    [Zelda 1 - Return of the Hylian](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Return%20of%20the%20Hylian.opk)
 1.    [Zelda 2 - Onilink Begins](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Onilink%20Begins.opk)
 1.    [Zelda 3 - Time to Triumph](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Zelda%20-%20Time%20to%20Triumph%20.opk)
+1.    [Zelda - Mystery of Solarus DX](https://1drv.ms/u/s!AhaEVBCD1ThthUY42vgkTdFbmzaH?e=poElVK)
+1.    [Zelda - Mystery of Solarus XD (Parody)](https://1drv.ms/u/s!AhaEVBCD1ThthUUGi3wUS9u0ZfYO?e=IHHdxd)
 1.    [Zelda - Navi's Quest - v1.6](https://github.com/a-dekker/repackaged-opks/raw/Zelda-NSQ/Zelda%20-%20Navi's%20Quest%201.6.opk)

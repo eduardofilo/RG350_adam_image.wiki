@@ -49,6 +49,7 @@ Todos los puertos se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4
 1.    [Evil Australians](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Evil%20Australians.opk)
 1.    [Falling Time](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Falling%20Time.opk)
 1.    [Finite](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Finite.opk)
+1.    [FloboPuyo](https://github.com/a-dekker/repackaged-opks/raw/main/flobopuyo.opk)
 1.    [Free Heroes 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Free%20Heroes%202.opk)  - copiar los ficheros *.agg del juego original a `~/.fheroes2/data` y los ficheros *.mp2 de mapa a `~/.fheroes/maps`
 1.    [FreeBlocks](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/FreeBlocks.opk)
 1.    [FreeDink](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/freedink.opk) - port de: Dink Smallwood

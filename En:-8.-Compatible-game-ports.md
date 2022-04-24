@@ -6,7 +6,7 @@ Many of the games were found thanks to the repositories of [Jakz](https://github
 All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CRlbPN6IpFPgl?e=ERwRNh) as a further backup.  They can be downloaded separately or in bulk via this link.
 
 `~/` refers to the home directory, i.e `/media/data/local/home/`<br>
-1.    [Abbaye des Morts - aka Abbey of the Dead](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abbaye%20des%20Morts.opk) 
+1.    [Abbaye des Morts - aka Abbey of the Dead](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abbaye%20des%20Morts.opk)
 1.    [Abbey of Crime, the - v1.0](https://github.com/Samuel85/Abbey/releases/download/RG350_v1.0/abbey_v1.0.opk)
 1.    [Abu Simbel Profanation Deluxe](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abu%20Simbel%20Profanation%20Deluxe.opk)
 1.    [Airball](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Airball.opk)
@@ -102,7 +102,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [NXEngine](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/NXEngine.opk)  - duplicate of: Cave Story
 1.    [Odamex](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/odamex.opk)
 1.    [Open Sonic](https://github.com/a-dekker/repackaged-opks/raw/some_more_odbeta_fixed/opensonic.opk)  - For RG350M users: set the resolution to "normal" in the options menu.
-1.    [OpenBOR - 3.0_r4165](https://drive.google.com/file/d/0BwYi4RGX-HSaNXZSWWJONktXS3c/view?resourcekey=0-PurgPpTvJb0g1mK0u0BSWg)  - copy OpenBOR Pak Files into `/usr/local/share/OpenBOR/Paks/`
+1.    [OpenBOR - 3.0_r4165](https://drive.google.com/file/d/0BwYi4RGX-HSaNXZSWWJONktXS3c/view?resourcekey=0-PurgPpTvJb0g1mK0u0BSWg)  - copy OpenBOR Pak Files into `/usr/local/share/OpenBOR/Paks/` or `/media/sdcard/OpenBOR/Paks`
 1.    [OpenJazz - aka Jazz Jackrabbit](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/OpenJazz.opk)  - copy game data to `~/.openjazz` filenames in uppercase except music files `*.psm` which are lowercase
 1.    [OpenLara - aka Tomb Raider](https://github.com/plrguez/OpenLara/releases/download/20220201-od-v1.0.2/OpenLara_gles2.opk)  - copy game data to `/media/sdcard/OpenLara`    <details><summary>Game Data</summary><p><br>Android/PC/PSX/Saturn Data Files: `/media/sdcard/OpenLara/DATA/`<br>Optional - PSX/Saturn Load Screen Images: `/media/sdcard/OpenLara/{BINDATA or DECDATA or DELDATA}/`<br>Optional - PC FMV Files: `/media/sdcard/OpenLara/FMV/`<br>Optional - PC/PS1/Saturn Audio Files: `/media/sdcard/OpenLara/audio/` (labeled track_XX.ogg, from 02 to 60)</p></details>
 1.    [OpenTitus - aka Titus the Fox](https://drive.google.com/file/d/0BwYi4RGX-HSabWNXbF9YSHZOY2s/edit?usp=sharing)  - copy [game data](https://abandonwaregames.net/download.php?game=titus%20the%20fox&os=pc&sid=0&uuid=) to `~/.titus`

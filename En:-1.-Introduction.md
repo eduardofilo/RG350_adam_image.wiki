@@ -34,5 +34,6 @@ Result of a collaboration project of Team RParadise formed by:
 
 * [Brumagix Gamer](https://www.youtube.com/channel/UCrdNisYjDd7qI1Zv2ZLwBrQ)
 * [eduardófilo](https://apuntes.eduardofilo.es/)
-* Juanmote (Juanma)
+* Juanmote (https://github.com/Juanmote)
 * [La Retro Cueva](https://www.youtube.com/channel/UCQm1VwD4sFoOUx6rq-at7jA)
+* [Swanny](https://github.com/neilswann80)

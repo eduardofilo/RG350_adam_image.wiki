@@ -34,6 +34,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Commander Genius - 1.8.3-v2](https://github.com/goldmojo/Commander-Genius/releases/download/v1.8.3-v2_rg350/cgenius-1.8.3-v2.opk)
 1.    [Coppergreen](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Coppergreen.opk)
 1.    [Deadly Eye](https://github.com/a-dekker/repackaged-opks/raw/geca_games/DeadlyEye.opk)
+1.    [Defeat Me!](https://github.com/a-dekker/repackaged-opks/raw/main/defeatme.opk)
 1.    [Descent 1 Rebirth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Descent%201%20Rebirth.opk)  - (Optional) Descent 1 Data Files `~/.d1x-rebirth` will fallback to built-in Shareware if not found.
 1.    [Descent 2 Rebirth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Descent%202%20Rebirth.opk)  - (Optional) Descent 2 Data Files `~/.d2x-rebirth` will fallback to built-in Shareware if not found.
 1.    [Devilutionx - aka Diablo](https://github.com/diasurgical/devilutionX/releases/download/1.3.0/devilutionx-rg350.opk)  - copy game data (diabdat.mpq) to: `~/.local/share/diasurgical/devilution`
@@ -93,6 +94,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Midnight Wild](http://www.crait.net/download.php?file=MidnightWildOPK.zip)
 1.    [MineSweeper](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/MineSweeper.opk)
 1.    [MiniSlug](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/MiniSlug.opk)
+1.    [Monochrome Worlds](https://github.com/a-dekker/repackaged-opks/raw/main/monochromeworlds.opk)
 1.    [Mr. Drillux](https://github.com/jbanes/rs97-mrdrillux/releases/download/v1.1/mrdrillux.opk)
 1.    [Mr. Sitwell in Turbo WC Magical Adventure](https://github.com/a-dekker/repackaged-opks/raw/geca_games/Sitwell.opk)
 1.    [nCrafti](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/ncrafti_gcw0.opk)

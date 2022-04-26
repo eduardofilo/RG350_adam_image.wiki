@@ -135,6 +135,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Skull](https://github.com/a-dekker/repackaged-opks/raw/some_more_odbeta_fixed/Skull.opk)
 1.    [Slappa!](https://github.com/a-dekker/repackaged-opks/raw/slappa/Slappa!.opk)
 1.    [Snowman](https://github.com/a-dekker/repackaged-opks/raw/snowman/Snowman.opk)
+1.    [Sokoban](https://github.com/a-dekker/repackaged-opks/raw/main/Sokoban.opk)
 1.    [Sonic Robo Blast 2](https://drive.google.com/open?id=1Lgg-sNFN8zPFdkbuk5te2CWc9iUY7rF8)
 1.    [Sonic Robo Blast 2 Kart](https://gitlab.com/gameblabla/gameblabla-releases/-/raw/master/opk/gcw0/srb2kart_gcw0.opk)
 1.    [Spartak Chess](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Spartak%20Chess.opk)

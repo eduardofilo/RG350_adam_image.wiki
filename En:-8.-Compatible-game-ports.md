@@ -21,6 +21,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Bermuda Syndrome](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Bermuda%20Syndrome.opk)  - copy game data to `~/.bermudasyndrome/DATA`    <details><summary>Music Files</summary><p><br>In order to get music to work within the game...<br>Convert the MIDI (.mid) files to OGG VORBIS (96 Kbps - 22,05 KHz - Stereo) .ogg file format.<br>Change the filenames as outlined in the list below and place in `~/.bermudasyndrome/MUSIC`<br><br>title.mid=> track01.ogg<br>flyaway.mid => track02.ogg<br>jungle1.mid => track03.ogg<br>sadialog.mid => track04.ogg<br>caves.mid => track05.ogg<br>jungle2.mid => track06.ogg<br>darkcave.mid => track07.ogg<br>waterdiv.mid => track08.ogg<br>merian1.mid => track09.ogg<br>telquad.mid => track10.ogg<br>gameover.mid => track11.ogg<br>complete.mid => track12.ogg</p></details>
 1.    [Biniax2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Biniax2.opk)
 1.    [Blob Wars Metal - Blob Solid](https://drive.google.com/file/d/0BwYi4RGX-HSaZ08xb3QtRjYxTVE/edit)
+1.    [Blockdude](https://github.com/a-dekker/repackaged-opks/raw/main/blockdude.opk)
 1.    [Blockling](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockling.opk)
 1.    [Blockrage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockrage.opk)
 1.    [Brickomania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/brickomania.opk)

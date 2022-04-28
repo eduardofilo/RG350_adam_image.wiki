@@ -78,6 +78,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Jet Set Willy II (Remake)](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/JET%20SET%20WILLY%20II%20(Remake))
 1.    [Journey to the Center of the Earth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Journey%20to%20the%20Center%20of%20the%20Earth.zip)
 1.    [Jump n Blob](https://github.com/a-dekker/repackaged-opks/raw/Jump-n-Blob/jnb.opk)
+1.    [Just4Qix](https://github.com/a-dekker/repackaged-opks/raw/main/Just4Qix.opk)
 1.    [Kobo Deluxe](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Kobo%20Deluxe.opk)
 1.    [KOF - Flames of Courage - v5](https://drive.google.com/open?id=1HlGJIwxKIPYay5vPuiZ89_Kh_cgyytGh)
 1.    [Koules](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Koules.opk)

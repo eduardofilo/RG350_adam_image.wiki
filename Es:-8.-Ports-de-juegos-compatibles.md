@@ -99,6 +99,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Monochrome Worlds](https://github.com/a-dekker/repackaged-opks/raw/main/monochromeworlds.opk)
 1.    [Mr. Drillux](https://github.com/jbanes/rs97-mrdrillux/releases/download/v1.1/mrdrillux.opk)
 1.    [Mr. Sitwell in Turbo WC Magical Adventure](https://github.com/a-dekker/repackaged-opks/raw/geca_games/Sitwell.opk)
+1.    [Mutant Tank Knights](https://github.com/a-dekker/repackaged-opks/raw/main/MutantTankKnights.opk)
 1.    [nCrafti](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/ncrafti_gcw0.opk)
 1.    [Nicky Boum](https://github.com/a-dekker/repackaged-opks/raw/nicky_boum/nicky_boum.opk)  - copiar datos del juego (*.BLK *.CDG *.REF *.SPR *.SQX) a `~/.nicky_boum/data`
 1.    [nKaruga](https://github.com/gameblabla/nKaruga/releases)
@@ -113,6 +114,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [OpenTyrian](https://github.com/a-dekker/repackaged-opks/raw/OpenTyrian-ODBeta-RG350M/Open%20Tyrian.opk)  - En la primera ejecución ajustar la pantalla seleccionando: `OpenTyrian -> Scaler: hq2x`
 1.    [OpenXcom Extended](https://github.com/uncletrunks/OXCE-od/releases/download/rel1/oxce-1606633996.opk)
 1.    [Overheated](https://github.com/a-dekker/repackaged-opks/raw/overheated/overheated.opk)
+1.    [Pang](https://github.com/a-dekker/repackaged-opks/raw/main/pang.opk)
 1.    [Passage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Passage.opk)
 1.    [Power Manga](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Power%20Manga.opk)
 1.    [Powder](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/POWDER.opk)

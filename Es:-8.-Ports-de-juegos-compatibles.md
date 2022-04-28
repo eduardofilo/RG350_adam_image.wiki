@@ -130,7 +130,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [SameGoo](https://github.com/a-dekker/repackaged-opks/raw/SameGoo/SameGoo.opk)
 1.    [SDL Sand](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/SDL%20Sand.opk)
 1.    [SDL Scavenger](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/SDL%20Scavenger.opk)
-1     [SDL SLiDing](https://github.com/a-dekker/repackaged-opks/raw/main/SDLSLiDing.opk)
+1.    [SDL SLiDing](https://github.com/a-dekker/repackaged-opks/raw/main/SDLSLiDing.opk)
 1.    [Shadow Warrior](https://github.com/a-dekker/repackaged-opks/raw/Shadow-Warrior/Shadow%20Warrior.opk)  - copiar datafiles a `~/.jfsw/sw.grp`
 1.    [Shisen-Seki](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/Shisen-Seki.opk)
 1.    [Shooter Game](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Shooter%20Game.opk)

@@ -130,6 +130,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [SameGoo](https://github.com/a-dekker/repackaged-opks/raw/SameGoo/SameGoo.opk)
 1.    [SDL Sand](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/SDL%20Sand.opk)
 1.    [SDL Scavenger](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/SDL%20Scavenger.opk)
+1.    [SDL SLiDing](https://github.com/a-dekker/repackaged-opks/raw/main/SDLSLiDing.opk)
 1.    [Shadow Warrior](https://github.com/a-dekker/repackaged-opks/raw/Shadow-Warrior/Shadow%20Warrior.opk)  - copy game data to `~/.jfsw/sw.grp`
 1.    [Shisen-Seki](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/Shisen-Seki.opk)
 1.    [Shooter Game](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Shooter%20Game.opk)
@@ -154,6 +155,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Super Transball 2](https://github.com/a-dekker/repackaged-opks/raw/stransball2/stransball2.opk)
 1.    [Supertux](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/SuperTux.opk)
 1.    [Syobon Action](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Syobon%20Action.opk)
+1.    [Tail-Tale](https://github.com/a-dekker/repackaged-opks/raw/main/TailTale.opk)
 1.    [Tappy Plane](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Tappy%20Plane.opk)
 1.    [Tecnoballz](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/tecnoballz-fixed.opk)
 1.    [Tic Tac Toe](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/tic_tac_toe.opk)

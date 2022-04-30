@@ -103,6 +103,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Mr. Sitwell in Turbo WC Magical Adventure](https://github.com/a-dekker/repackaged-opks/raw/geca_games/Sitwell.opk)
 1.    [Mutant Tank Knights](https://github.com/a-dekker/repackaged-opks/raw/main/MutantTankKnights.opk)
 1.    [nCrafti](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/ncrafti_gcw0.opk)
+1.    [Nebulus](https://github.com/a-dekker/repackaged-opks/raw/main/Nebulus.opk)
 1.    [Nicky Boum](https://github.com/a-dekker/repackaged-opks/raw/nicky_boum/nicky_boum.opk)  - copiar datos del juego (*.BLK *.CDG *.REF *.SPR *.SQX) a `~/.nicky_boum/data`
 1.    [nKaruga](https://github.com/gameblabla/nKaruga/releases)
 1.    [Noiz2sa](https://pdroms.de/?__df=2b0a0c1f5716043a13544b553a4d2226323a3f00170a4c4b1f0c151b191b565657521b191b5055525d56)
@@ -127,6 +128,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Ranita (juego tipo Frogger)](https://www.mediafire.com/file/gd6yw4d3hsd9sxc/Ranita.opk/file)
 1.    [REminiscence - aka Flashback](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/REminiscence.opk)  - copiar datos del juego a `~/.REminiscence/data`
 1.    [Ri-Li](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Ri-Li.opk)
+1.    [Rise of the Triad: Dark War](https://github.com/a-dekker/repackaged-opks/raw/main/Rise%20of%20The%20Triad.opk)  - copiar datos del juego (DARKWAR.RTL, DARKWAR.WAD, REMOTE1.RTS) a `~/.rott/darkwar`
 1.    [Roadfighter](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/roadfighter.opk)
 1.    [Rock Rain 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Rock%20Rain%202.opk)
 1.    [Rookie Hero - 20191120](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/rookiehero_20191120.opk)

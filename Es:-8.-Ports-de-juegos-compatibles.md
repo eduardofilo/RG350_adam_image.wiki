@@ -196,3 +196,4 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Zelda - Mystery of Solarus XD (Parody)](https://1drv.ms/u/s!AhaEVBCD1ThthUUGi3wUS9u0ZfYO?e=IHHdxd)
 1.    [Zelda - Navi's Quest - v1.6](https://github.com/a-dekker/repackaged-opks/raw/Zelda-NSQ/Zelda%20-%20Navi's%20Quest%201.6.opk)
 1.    [Zelda - Tunics](https://github.com/a-dekker/repackaged-opks/raw/main/Tunics_solaris.opk)
+1.    [Znax](https://github.com/a-dekker/repackaged-opks/raw/main/znax.opk)

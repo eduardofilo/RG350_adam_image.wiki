@@ -61,6 +61,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Fruit'Y](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Fruit'Y.opk)
 1.    [Ganbare Natsuki-San!](https://gitlab.com/gameblabla/gameblabla-releases/-/raw/master/opk/gcw0/gnp.opk)
 1.    [Geca Blaster 2](https://github.com/a-dekker/repackaged-opks/raw/geca_games/GecaBlaster2.opk)
+1.    [Gem Drop X](https://github.com/a-dekker/repackaged-opks/raw/main/gemdropx.opk)
 1.    [Giana's Return](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Giana's%20Return.opk)
 1.    [Ghouls n Ghosts Remix](https://github.com/a-dekker/repackaged-opks/raw/some_more_odbeta_fixed/ggr_056.opk)  - For RG350M users: set the resolution to 640x480 in the video menu and restart the game
 1.    [Griel's Quest for the Sangraal](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Griel's%20Quest%20for%20the%20Sangraal.opk)

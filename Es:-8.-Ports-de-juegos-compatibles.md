@@ -22,7 +22,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Biniax2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Biniax2.opk)
 1.    [Blob Wars Metal - Blob Solid](https://drive.google.com/file/d/0BwYi4RGX-HSaZ08xb3QtRjYxTVE/edit)
 1.    [Blockdude](https://github.com/a-dekker/repackaged-opks/raw/main/blockdude.opk)
-1.    [Blockling](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockling.opk)
+1.    [Blockling](https://1drv.ms/u/s!AhaEVBCD1ThtgiMpliMA2jKw_Bug?e=gSull6)
 1.    [Blockrage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockrage.opk)
 1.    [BoulderDash](https://github.com/a-dekker/repackaged-opks/raw/main/boulder.opk)
 1.    [Brickomania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/brickomania.opk)

@@ -26,6 +26,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Blockdude](https://github.com/a-dekker/repackaged-opks/raw/main/blockdude.opk)
 1.    [Blockling](https://1drv.ms/u/s!AhaEVBCD1ThtgiMpliMA2jKw_Bug?e=gSull6)
 1.    [Blockrage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockrage.opk)
+1.    [BlueCube4D](https://github.com/a-dekker/repackaged-opks/raw/main/BlueCube4D.opk)
 1.    [BoulderDash](https://github.com/a-dekker/repackaged-opks/raw/main/boulder.opk)
 1.    [Brickomania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/brickomania.opk)
 1.    [Cannonball - aka OutRun](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Cannonball.opk)  - copy game data `TOS OutRun (sitdown/upright, Rev B)` to `~/.cannonball/rom`
@@ -35,6 +36,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Chinese Paladin](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Chinese%20Paladin%20(PAL)%20SDL.opk)
 1.    [Chocolate Doom](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Chocolate%20Doom%20(Explorer).opk)
 1.    [Circuit Dude](http://www.crait.net/download.php?file=CircuitDudeOPK.zip)
+1.    [Color Lines](https://github.com/a-dekker/repackaged-opks/raw/main/colorlines.opk)
 1.    [Commander Genius - 1.8.3-v2](https://github.com/goldmojo/Commander-Genius/releases/download/v1.8.3-v2_rg350/cgenius-1.8.3-v2.opk)
 1.    [Coppergreen](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Coppergreen.opk)
 1.    [Dave Gnukem](https://github.com/a-dekker/repackaged-opks/raw/main/DaveGnukem.opk)

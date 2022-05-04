@@ -36,6 +36,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Circuit Dude](http://www.crait.net/download.php?file=CircuitDudeOPK.zip)
 1.    [Commander Genius - 1.8.3-v2](https://github.com/goldmojo/Commander-Genius/releases/download/v1.8.3-v2_rg350/cgenius-1.8.3-v2.opk)
 1.    [Coppergreen](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Coppergreen.opk)
+1.    [Dave Gnukem](https://github.com/a-dekker/repackaged-opks/raw/main/DaveGnukem.opk)
 1.    [Deadly Eye](https://github.com/a-dekker/repackaged-opks/raw/geca_games/DeadlyEye.opk)
 1.    [Defeat Me!](https://github.com/a-dekker/repackaged-opks/raw/main/defeatme.opk)
 1.    [Descent 1 Rebirth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Descent%201%20Rebirth.opk)  - (Optional) Descent 1 Data Files `~/.d1x-rebirth` will fallback to built-in Shareware if not found.

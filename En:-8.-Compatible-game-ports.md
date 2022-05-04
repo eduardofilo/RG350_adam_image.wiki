@@ -137,6 +137,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Rookie Hero - 20191120](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/rookiehero_20191120.opk)
 1.    [Sabre](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Sabre.opk)
 1.    [SameGoo](https://github.com/a-dekker/repackaged-opks/raw/SameGoo/SameGoo.opk)
+1.    [Sarah-Maries Eierjagd](https://github.com/a-dekker/repackaged-opks/raw/main/eier.opk)
 1.    [SDL Sand](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/SDL%20Sand.opk)
 1.    [SDL Scavenger](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/SDL%20Scavenger.opk)
 1.    [SDL SLiDing](https://github.com/a-dekker/repackaged-opks/raw/main/SDLSLiDing.opk)

@@ -97,6 +97,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Legend of Edgar](https://drive.google.com/file/d/0BwYi4RGX-HSadktLNS15VlNWV2M/edit)
 1.    [Liero](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Liero.opk)
 1.    [Lord of the Rings Engine](https://github.com/a-dekker/repackaged-opks/raw/main/lotr.opk)  - Copy game data to `~/.lotr/DATA`
+1.    [Mad Bomber](https://github.com/a-dekker/repackaged-opks/raw/main/madbomber.opk)
 1.    [Manic Miner](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Manic%20Miner)
 1.    [Marathon 1](https://github.com/a-dekker/repackaged-opks/raw/Marathon/Marathon_20191109.opk)
 1.    [Marathon 2](https://github.com/a-dekker/repackaged-opks/raw/Marathon2_and_infinity/Marathon%202_20191109.opk)

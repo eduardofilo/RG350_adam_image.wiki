@@ -42,6 +42,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Dave Gnukem](https://github.com/a-dekker/repackaged-opks/raw/main/DaveGnukem.opk)
 1.    [Deadly Eye](https://github.com/a-dekker/repackaged-opks/raw/geca_games/DeadlyEye.opk)
 1.    [Defeat Me!](https://github.com/a-dekker/repackaged-opks/raw/main/defeatme.opk)
+1.    [Defendguin](https://github.com/a-dekker/repackaged-opks/raw/main/defendguin.opk)
 1.    [Descent 1 Rebirth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Descent%201%20Rebirth.opk)  - (Opcional) Descent 1 Data Files `~/.d1x-rebirth` se utilizarán los ficheros Shareware que van incluidos si no se encuentran datos del juego instalados manualmente.
 1.    [Descent 2 Rebirth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Descent%202%20Rebirth.opk)  - (Opcional) Descent 2 Data Files `~/.d2x-rebirth` se utilizarán los ficheros Shareware que van incluidos si no se encuentran datos del juego instalados manualmente.
 1.    [Devilutionx - aka Diablo](https://github.com/diasurgical/devilutionX/releases/download/1.3.0/devilutionx-rg350.opk)  - copiar datos del juego (`diabdat.mpq`) a: `~/.local/share/diasurgical/devilution`
@@ -128,6 +129,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Overheated](https://github.com/a-dekker/repackaged-opks/raw/overheated/overheated.opk)
 1.    [Pang](https://github.com/a-dekker/repackaged-opks/raw/main/pang.opk)
 1.    [Passage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Passage.opk)
+1.    [Pop Star](https://github.com/a-dekker/repackaged-opks/raw/main/popstar.opk)
 1.    [Power Manga](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Power%20Manga.opk)
 1.    [Powder](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/POWDER.opk)
 1.    [PRBOOM+](https://github.com/Ninoh-FOX/PrBoom-plus-for-RG350/releases/download/v0.3bis/prboom+.opk)

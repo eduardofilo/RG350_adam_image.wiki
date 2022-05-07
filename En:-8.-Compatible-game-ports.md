@@ -192,6 +192,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Triple Trapled](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Triple%20Trapled.opk)
 1.    [Tron-clone](https://github.com/jamesofarrell/tron-clone/releases)
 1.    [Tux Football](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Tux%20Football.opk)
+1.    [uMario](https://github.com/a-dekker/repackaged-opks/raw/main/uMario.opk) - As with more SDL2 games it seems, exiting the game is problematic, so you need to restart the device after playing. It's a bit on the slow side, but that could be on devices with a higher resolution specific.
 1.    [UMG Demo](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/UMG%20Demo.opk)
 1.    [Vectoroids](https://github.com/a-dekker/repackaged-opks/raw/vectoroids/vectoroids.opk)
 1.    [Vorton](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Vorton.opk)

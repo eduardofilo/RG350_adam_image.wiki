@@ -202,6 +202,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Waternet](https://github.com/a-dekker/repackaged-opks/raw/main/waternet.opk)
 1.    [Wetspot 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Wetspot%202.opk)
 1.    [Witching Hour](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Witching%20Hour.opk)
+1.    [Wizznic](https://github.com/a-dekker/repackaged-opks/raw/main/wizznic.opk)
 1.    [Worship Vector](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Worship%20Vector.opk)
 1.    [XRick](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/XRick%20.opk)
 1.    [Xump](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Xump.opk)

@@ -18,6 +18,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Apricots](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Apricots.opk)
 1.    [Arkanoid](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Arkanoid.opk)
 1.    [Art Shot](https://github.com/a-dekker/repackaged-opks/raw/geca_games/ArtShot.opk)
+1.    [Atomiks](https://github.com/a-dekker/repackaged-opks/raw/main/atomiks.opk)
 1.    [BallOmania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/ballomania.opk)
 1.    [Bathyscaphe - 20191114](https://github.com/RafaVico/RG350_APPREPOSITORY/blob/master/Games/batiscafo_20191114.opk)  - Submarine game
 1.    [Bermuda Syndrome](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Bermuda%20Syndrome.opk)  - copy game data to `~/.bermudasyndrome/DATA`    <details><summary>Music Files</summary><p><br>In order to get music to work within the game...<br>Convert the MIDI (.mid) files to OGG VORBIS (96 Kbps - 22,05 KHz - Stereo) .ogg file format.<br>Change the filenames as outlined in the list below and place in `~/.bermudasyndrome/MUSIC`<br><br>title.mid=> track01.ogg<br>flyaway.mid => track02.ogg<br>jungle1.mid => track03.ogg<br>sadialog.mid => track04.ogg<br>caves.mid => track05.ogg<br>jungle2.mid => track06.ogg<br>darkcave.mid => track07.ogg<br>waterdiv.mid => track08.ogg<br>merian1.mid => track09.ogg<br>telquad.mid => track10.ogg<br>gameover.mid => track11.ogg<br>complete.mid => track12.ogg</p></details>

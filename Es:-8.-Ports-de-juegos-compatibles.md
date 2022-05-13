@@ -41,6 +41,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Color Lines](https://github.com/a-dekker/repackaged-opks/raw/main/colorlines.opk)
 1.    [Commander Genius - 1.8.3-v2](https://github.com/goldmojo/Commander-Genius/releases/download/v1.8.3-v2_rg350/cgenius-1.8.3-v2.opk)
 1.    [Coppergreen](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Coppergreen.opk)
+1.    [Cosmo-engine](https://github.com/a-dekker/repackaged-opks/raw/main/cosmo-engine.opk)  - Coloque los datos del juego (todos los archivos COSMO*.*) en `~/.cosmo-engine`
 1.    [Dave Gnukem](https://github.com/a-dekker/repackaged-opks/raw/main/DaveGnukem.opk)
 1.    [Deadly Eye](https://github.com/a-dekker/repackaged-opks/raw/geca_games/DeadlyEye.opk)
 1.    [Defeat Me!](https://github.com/a-dekker/repackaged-opks/raw/main/defeatme.opk)

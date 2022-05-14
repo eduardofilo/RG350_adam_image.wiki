@@ -181,6 +181,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Supertux](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/SuperTux.opk)
 1.    [Syobon Action](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Syobon%20Action.opk)
 1.    [Tail-Tale](https://github.com/a-dekker/repackaged-opks/raw/main/TailTale.opk)
+1.    [Tapan Kaikki 4: Bloodshed](https://github.com/a-dekker/repackaged-opks/raw/main/tapankaikki4.opk)
 1.    [Tappy Plane](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Tappy%20Plane.opk)
 1.    [Tecnoballz](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/tecnoballz-fixed.opk)
 1.    [Teeter Torture](https://github.com/a-dekker/repackaged-opks/raw/main/TeeterTorture.opk)

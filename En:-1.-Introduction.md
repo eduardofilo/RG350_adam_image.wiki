@@ -27,7 +27,7 @@ The image is a dump after installing the following packages:
     * [ScummVM](https://downloads.scummvm.org/frs/scummvm/). Mainly thanks to [@citral23](https://github.com/citral23).
     * [Commander](https://github.com/od-contrib/commander/releases/latest). Thanks to [@glebm](https://github.com/glebm).
     * [uae4all](https://github.com/goldmojo/uae4all/releases/tag/Release-1-params-20201111-r2). Thanks to [@goldmojo](https://github.com/goldmojo).
-    * [GMU](https://github.com/plrguez/gmu-odbeta/releases/tag/v0.10.2-rc1-odbeta-20211024). Thanks to [@plrguez](https://github.com/plrguez).
+    * [GMU](https://github.com/plrguez/gmu-odbeta/releases/tag/v0.10.2-rc1-odbeta-20220521). Thanks to [@plrguez](https://github.com/plrguez).
     * [PyBackup](https://github.com/eduardofilo/RG350_py_backup/releases/latest)
 
 Result of a collaboration project of Team RParadise formed by:

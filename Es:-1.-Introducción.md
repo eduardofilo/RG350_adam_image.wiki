@@ -27,7 +27,7 @@ La imagen es un volcado tras realizar una instalación de los siguientes paquete
     * [ScummVM](https://downloads.scummvm.org/frs/scummvm/). Gracias principalmente a [@citral23](https://github.com/citral23).
     * [Commander](https://github.com/od-contrib/commander/releases/latest). Gracias a [@glebm](https://github.com/glebm).
     * [uae4all](https://github.com/goldmojo/uae4all/releases/tag/Release-1-params-20201111-r2). Gracias a [@goldmojo](https://github.com/goldmojo).
-    * [GMU](https://github.com/plrguez/gmu-odbeta/releases/tag/v0.10.2-rc1-odbeta-20211024). Gracias a [@plrguez](https://github.com/plrguez).
+    * [GMU](https://github.com/plrguez/gmu-odbeta/releases/tag/v0.10.2-rc1-odbeta-20220521). Gracias a [@plrguez](https://github.com/plrguez).
     * [PyBackup](https://github.com/eduardofilo/RG350_py_backup/releases/latest)
 
 Resultado de un proyecto de colaboración del Team RParadise formado por:

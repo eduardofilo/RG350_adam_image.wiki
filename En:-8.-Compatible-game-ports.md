@@ -150,6 +150,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Ri-Li](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Ri-Li.opk)
 1.    [Rise of the Triad: Dark War](https://github.com/a-dekker/repackaged-opks/raw/main/Rise%20of%20The%20Triad.opk)  - copy game data (DARKWAR.RTL, DARKWAR.WAD, REMOTE1.RTS) to `~/.rott/darkwar`
 1.    [Roadfighter](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/roadfighter.opk)
+1.    [Rock Dodger](https://github.com/a-dekker/repackaged-opks/raw/main/rockdodger.opk)
 1.    [Rock Rain 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Rock%20Rain%202.opk)
 1.    [Rocks'n'Diamonds](https://github.com/a-dekker/repackaged-opks/raw/main/rocksndiamonds.opk)
 1.    [Rookie Hero - 20191120](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/rookiehero_20191120.opk)

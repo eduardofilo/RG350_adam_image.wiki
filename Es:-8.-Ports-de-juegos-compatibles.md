@@ -9,6 +9,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Abbaye des Morts - aka Abbey of the Dead](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abbaye%20des%20Morts.opk)
 1.    [Abbey of Crime, the - v1.0](https://github.com/Samuel85/Abbey/releases/download/RG350_v1.0/abbey_v1.0.opk)
 1.    [Abu Simbel Profanation Deluxe](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abu%20Simbel%20Profanation%20Deluxe.opk)
+1.    [Abuse SDL](https://github.com/a-dekker/repackaged-opks/raw/main/abuse.opk)
 1.    [Airball](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Airball.opk)
 1.    [Airstrike](https://github.com/a-dekker/repackaged-opks/raw/main/airstrike.opk)
 1.    [Alert](https://github.com/uncletrunks/alert_od/releases/download/r1/alert-1631805358.opk)

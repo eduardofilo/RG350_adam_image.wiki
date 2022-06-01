@@ -37,6 +37,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [C-Dogs SDL](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/C-Dogs%20SDL.opk)
 1.    [Chinese Paladin](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Chinese%20Paladin%20(PAL)%20SDL.opk)
 1.    [Chocolate Doom](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Chocolate%20Doom%20(Explorer).opk)
+1.    [Chroma](https://github.com/a-dekker/repackaged-opks/raw/main/chroma.opk)
 1.    [Circuit Dude](http://www.crait.net/download.php?file=CircuitDudeOPK.zip)
 1.    [Circus Linux](https://github.com/a-dekker/repackaged-opks/raw/main/circuslinux.opk)
 1.    [Color Lines](https://github.com/a-dekker/repackaged-opks/raw/main/colorlines.opk)

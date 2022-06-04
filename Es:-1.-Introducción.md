@@ -26,7 +26,7 @@ La imagen es un volcado tras realizar una instalación de los siguientes paquete
     * [BeebEm](https://github.com/plrguez/beebem-od). Gracias a [@plrguez](https://github.com/plrguez).
     * [ScummVM](https://downloads.scummvm.org/frs/scummvm/). Gracias principalmente a [@citral23](https://github.com/citral23).
     * [Commander](https://github.com/od-contrib/commander/releases/latest). Gracias a [@glebm](https://github.com/glebm).
-    * [RG350 Test](https://github.com/RafaVico/rg350_test). Gracias a [@RafaVico](https://github.com/RafaVico).
+    * [RG350 Test](https://github.com/RafaVico/rg350_test). Gracias a [@RafaVico](https://github.com/RafaVico). Instalada [esta versión modificada](https://github.com/eduardofilo/rg350_test/releases/tag/1.4_odbeta) adaptada a ODbeta.
     * [uae4all](https://github.com/goldmojo/uae4all/releases/tag/Release-1-params-20201111-r2). Gracias a [@goldmojo](https://github.com/goldmojo).
     * [GMU](https://github.com/plrguez/gmu-odbeta/releases/tag/v0.10.2-rc1-odbeta-20220526). Gracias a [@plrguez](https://github.com/plrguez).
     * [PyBackup](https://github.com/eduardofilo/RG350_py_backup/releases/latest)

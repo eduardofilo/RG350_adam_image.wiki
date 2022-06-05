@@ -89,6 +89,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Heart of Darkness](https://github.com/eduardofilo/RG350_adam_image/files/8283080/Heart.opk.zip) - copy game data (hod.paf, setup.dat and all files ending *.dem, *.lvl, *.sss, *.mst)  to `~/hode`
 1.    [Heart of The Alien - Redux](https://github.com/a-dekker/repackaged-opks/raw/hota/hota.opk)
 1.    [Heboris](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/heboris_gcw0.opk)
+1.    [Heroes](https://github.com/a-dekker/repackaged-opks/raw/main/heroes.opk)
 1.    [Hex-A-Hop](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Hex-A-Hop.opk)
 1.    [Hexen II](https://github.com/JohnnyonFlame/gcw0-hexen2/releases)  - copy game data (Config.cfg, pak0.pak, pak1.pak, PROGS.DAT, PROGS2.DAT, Strings.txt) to `~/.hexen2/data1`
 1.    [Hocoslamfy (Flappy Bird clone)](https://github.com/fgl82/hocoslamfy/releases/download/RG350-1.1/hocoslamfy-od.opk)

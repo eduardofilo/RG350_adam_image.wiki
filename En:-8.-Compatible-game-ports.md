@@ -209,7 +209,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Ultimate Tapan Kaikki, The](https://github.com/a-dekker/repackaged-opks/raw/main/ultimatetapankaikki.opk)
 1.    [uMario](https://github.com/a-dekker/repackaged-opks/raw/main/uMario.opk) - It's a bit on the slow side, but that could be on devices with a higher resolution specific.
 1.    [UMG Demo](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/UMG%20Demo.opk)
-1.    [Ur-Quan Masters aka Start Control II](https://1drv.ms/u/s!AhaEVBCD1ThthzB4GfGIW-KieF3r?e=NvxX00)
+1.    [Ur-Quan Masters - aka Start Control II](https://1drv.ms/u/s!AhaEVBCD1ThthzB4GfGIW-KieF3r?e=NvxX00)
 1.    [Vectoroids](https://github.com/a-dekker/repackaged-opks/raw/vectoroids/vectoroids.opk)
 1.    [Vorton](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Vorton.opk)
 1.    [VVVVVV](https://github.com/jamesofarrell/VVVVVV/releases/download/1.0.0/vvvvvv.opk)  - copy [data.zip](https://thelettervsixtim.es/makeandplay/data.zip) to `~/.local/share/VVVVVV/data.zip`

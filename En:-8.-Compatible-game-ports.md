@@ -115,6 +115,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Marathon Infinity](https://github.com/a-dekker/repackaged-opks/raw/Marathon2_and_infinity/Marathon%20Infinity_20191109.opk)
 1.    [Masteries Runners](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Masteries%20Runners.opk)
 1.    [MazezaM](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/MazezaM.opk)
+1.    [Maze of Galious](https://github.com/a-dekker/repackaged-opks/raw/main/mog.opk)
 1.    [Meritous](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Meritous.opk)
 1.    [Meteroid 3D](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Meteroid3d.opk)
 1.    [Metro-Cross Remake](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Metro-Cross%20Remake.opk)

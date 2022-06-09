@@ -18,7 +18,7 @@ The image is a dump after installing the following packages:
     * [FBA](https://github.com/plrguez/fba-sdl/releases/tag/r19_2021-10-18-.44_od_beta-fix-06). Thanks to [@plrguez](https://github.com/plrguez).
     * [JzIntv](https://github.com/eduardofilo/jzIntv/releases). Thanks to [@DavidKnight247](https://github.com/DavidKnight247).
     * [PCSX4All](https://github.com/jdgleaver/RG350_pcsx4all/releases/tag/1.5). Thanks to [@jdgleaver](https://github.com/jdgleaver).
-    * [PocketSNES](https://github.com/m45t3r/PocketSNES/releases/latest). Thanks to [@m45t3r](https://github.com/m45t3r).
+    * [PocketSNES](https://github.com/m45t3r/PocketSNES/releases/latest). Thanks to [@m45t3r](https://github.com/m45t3r). Installed [this modded version](https://github.com/eduardofilo/PocketSNES/releases/tag/gcw0-v2020.10.24_states_dir) that keeps save states in a separate directory.
     * [ReGBA](https://github.com/jdgleaver/ReGBA/releases/latest). Thanks to [@jdgleaver](https://github.com/jdgleaver). Installed [this modded version](https://github.com/eduardofilo/ReGBA/releases/tag/1.9.2_states_dir) that keeps save states in a separate directory.
     * [Tac08](https://0xcafed00d.itch.io/tac08-rg350). Thanks to [@0xCAFED00D](https://itch.io/profile/0xcafed00d).
     * [VbEmu](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/vbemu_gcw0.opk). Thanks to [@gameblabla](https://gitlab.com/gameblabla).

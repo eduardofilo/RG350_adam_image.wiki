@@ -56,8 +56,15 @@ A continuación se listan algunas combinaciones de teclas o atajos interesantes 
 |FBA (MAME, FBA y CPS)|Select|Insertar moneda|
 |FBA (MAME, FBA y CPS)|Start|Comenzar Jugador 1|
 |FBA (MAME, FBA y CPS)|Select + Start|Comenzar Jugador 2|
+|xMAME|Select + R1|Insertar moneda|
+|xMAME|Select + L1|Comenzar 1P|
 |xMAME|Select + L1 + R1|Salir del juego|
+|xMAME|L1 + R1|Pausa|
 |xMAME|Start + R1|Mostrar/ocultar el contador FPS|
+|xMAME|Start + L1|Menú de configuración|
+|xMAME|Start + Abajo|Hacer captura de pantalla (se almacena en `/media/data/local/share/xmame/xmameVV/snap`)|
+|xMAME|Start + Izquierda|Guardar state. Luego seleccionar casilla de guardado (por letras, hay 29) y pulsar A|
+|xMAME|Start + Derecha|Recuperar state. Luego seleccionar casilla donde se guardó y pulsar A|
 |Daphne|L1|Insertar moneda|
 |Daphne|Start|Comenzar juego|
 |Daphne|Select|Salir del juego|

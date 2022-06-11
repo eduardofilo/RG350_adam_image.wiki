@@ -63,8 +63,8 @@ A continuación se listan algunas combinaciones de teclas o atajos interesantes 
 |xMAME|Start + R1|Mostrar/ocultar el contador FPS|
 |xMAME|Start + L1|Menú de configuración|
 |xMAME|Start + Abajo|Hacer captura de pantalla (se almacena en `/media/data/local/share/xmame/xmameVV/snap`)|
-|xMAME|Start + Izquierda|Guardar state. Luego seleccionar casilla de guardado (por letras, hay 29) y pulsar A|
-|xMAME|Start + Derecha|Recuperar state. Luego seleccionar casilla donde se guardó y pulsar A|
+|xMAME|Start + Izquierda|Guardar state. Luego seleccionar casilla de guardado (por letras, hay 29) y pulsar `A`|
+|xMAME|Start + Derecha|Recuperar state. Luego seleccionar casilla donde se guardó y pulsar `A`|
 |Daphne|L1|Insertar moneda|
 |Daphne|Start|Comenzar juego|
 |Daphne|Select|Salir del juego|

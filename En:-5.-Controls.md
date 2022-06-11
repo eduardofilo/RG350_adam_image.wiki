@@ -12,7 +12,7 @@ Here are some cool shortcuts that can be used with the OpenDingux system, Simple
 |OpenDingux|Power + A|Hardware scaling ratio mode|
 |OpenDingux|Power + B|Mouse mode (formerly POWER + L1)|
 |OpenDingux|Power + Y|Sleep mode (tap POWER to resume)|
-|OpenDingux|Power + X|take screenshot (on ~/screenshots)|
+|OpenDingux|Power + X|Take screenshot (on `~/screenshots`)|
 |OpenDingux|A (while powering on)|It'll skip the logo and show the output of the init scripts|
 |OpenDingux|Select (while powering on)|Boot mode. Check [this guide](https://boards.dingoonity.org/retrominirs-90/a-quick-guide-to-flashing-opendingux-on-the-rs-90-using-windows-10-x64/msg186557/#msg186557)|
 |SimpleMenu|Start|Brings up the Settings screen|
@@ -56,8 +56,15 @@ Here are some cool shortcuts that can be used with the OpenDingux system, Simple
 |FBA (MAME, FBA and CPS)|Select|Insert coin|
 |FBA (MAME, FBA and CPS)|Start|Start Player 1|
 |FBA (MAME, FBA and CPS)|Select + Start|Start Player 2|
+|xMAME|Select + R1|Insert coin|
+|xMAME|Select + L1|Start Player 1|
 |xMAME|Select + L1 + R1|Quit|
+|xMAME|L1 + R1|Pause|
 |xMAME|Start + R1|Show/hide FPS counter|
+|xMAME|Start + L1|Configuration menu|
+|xMAME|Start + Down|Take screenshot (on `/media/data/local/share/xmame/xmameVV/snap`)|
+|xMAME|Start + Left|Savestate save. Then select save slot (by letter, there are 29) and press `A`|
+|xMAME|Start + Right|Savestate load. Then select save slot and press `A`|
 |Daphne|L1|Insert coin|
 |Daphne|Start|Start game|
 |Daphne|Select|Quit|

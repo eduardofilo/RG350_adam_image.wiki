@@ -95,6 +95,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Hocoslamfy (Flappy Bird clone)](https://github.com/fgl82/hocoslamfy/releases/download/RG350-1.1/hocoslamfy-od.opk)
 1.    [Homing Fever](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Homing%20Fever.opk)
 1.    [Hydra Castle Labyrinth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Hydra%20Castle%20Labyrinth.opk)
+1.    [IceBreaker](https://github.com/a-dekker/repackaged-opks/raw/main/icebreaker.opk)
 1.    [Inertia Blast](https://github.com/a-dekker/repackaged-opks/raw/main/inertiablast.opk)
 1.    [Jet Set Willy II (Remake)](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/JET%20SET%20WILLY%20II%20(Remake))
 1.    [Journey to the Center of the Earth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Journey%20to%20the%20Center%20of%20the%20Earth.zip)

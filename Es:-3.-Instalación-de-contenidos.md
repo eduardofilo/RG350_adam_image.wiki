@@ -149,7 +149,7 @@ En este sistema hay 3 tipos de emuladores distintos, algunos de ellos soportando
 
 Los ports o juegos irán en el directorio `/media/sdcard/apps` que corresponde con el directorio `apps` en la raíz de la tarjeta externa. En ese directorio deberemos incorporar los OPKs que internamente deberán estar asociados a la categoría `games` para que SimpleMenu los muestre en el listado de la sección `Applications` del grupo `Apps & Games`.
 
-En cuanto a la disponibilidad de estos ports o juegos, la mayoría de ellos son software libre. Un buen recopilatorio puede encontrarse en la Discussion #191 gracias al esfuerzo de @neilswann80, @JORGETECH y @Juanmote.
+En cuanto a la disponibilidad de estos ports o juegos, la mayoría de ellos son software libre. Un buen recopilatorio puede encontrarse [aquí](https://github.com/eduardofilo/RG350_adam_image/wiki/Es:-8.-Ports-de-juegos-compatibles) gracias al esfuerzo de @neilswann80, @a-dekker, @JORGETECH y @Juanmote.
 
 ## Previews
 

@@ -68,6 +68,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Finite](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Finite.opk)
 1.    [FloboPuyo](https://github.com/a-dekker/repackaged-opks/raw/main/flobopuyo.opk)
 1.    [Flood-It! 320x240](https://github.com/padawin/floodit-clone/files/1366839/floodit.1.2.GCW-ZERO.tar.gz) or [Flood-It! 640x480](https://github.com/a-dekker/repackaged-opks/raw/main/floodit_rg350m.opk)
+1.    [Formido](https://github.com/a-dekker/repackaged-opks/raw/main/formido.opk)
 1.    [Free Heroes 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Free%20Heroes%202.opk)  - copy game data (all *.agg files) to `~/.fheroes2/data` and maps (all *.mp2 files) to `~/.fheroes/maps`
 1.    [FreeBlocks](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/FreeBlocks.opk)
 1.    [FreeDink](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/freedink.opk)  - duplicate of: Dink Smallwood

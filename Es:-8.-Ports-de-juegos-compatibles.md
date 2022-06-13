@@ -55,6 +55,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Dink Smallwood](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/dinksmallwood.opk)
 1.    [DiviDead](https://gitlab.com/gameblabla/gameblabla-releases/-/raw/master/opk/gcw0/dividead_gcw0.opk?inline=false)
 1.    [DIV Frogger](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/DIV%20Frogger.opk)
+1.    [Dodgin' Diamond 2](https://github.com/a-dekker/repackaged-opks/raw/main/dd2.opk)
 1.    [Dog Poo Game](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Dog%20Poo%20Game.opk)
 1.    [EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/raw/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)
 1.    [EchoGame](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/echogame.opk)

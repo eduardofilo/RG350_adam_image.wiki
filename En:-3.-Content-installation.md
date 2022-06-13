@@ -147,7 +147,7 @@ In this system there are 3 different types of emulators, some of them supporting
 
 The ports or games will go in the directory `/media/sdcard/apps` which corresponds to the `apps` directory in the root of the EXT card. In that directory we must incorporate the OPKs that internally must be associated to the `games` category for SimpleMenu to show them in the list of the `Applications` section of the `Apps & Games` group.
 
-As for the availability of these ports or games, most of them are free software. A good compilation can be found [here](https://github.com/eduardofilo/RG350_adam_image/wiki/En:-8.-Compatible-game-ports) thanks to the efforts of @neilswann80, @JORGETECH and @Juanmote.
+As for the availability of these ports or games, most of them are free software. A good compilation can be found [here](https://github.com/eduardofilo/RG350_adam_image/wiki/En:-8.-Compatible-game-ports) thanks to the efforts of @neilswann80, @a-dekker, @JORGETECH and @Juanmote.
 
 ## Previews
 

@@ -66,3 +66,5 @@ La versión 2.0 incluye un cambio importante para facilitar la actualización de
 Para facilitar la migración especial entre las ramas 1.x y 2.x de la imagen, se ha creado una pequeña utilidad que copia todos los savestates a la nueva estructura de directorios que los mantiene en la tarjeta externa a partir de ahora. Los favoritos de SimpleMenu y los ajustes hechos en cada ROM del emulador elegido para ejecutarlas también son copiados. La uitlidad es el fichero `adam_v2.0_migrator.opk` incluido en la release v2.0. El siguiente vídeo muestra cómo instalar y utilizar esta utilidad.
 
 [![Ver vídeo](https://img.youtube.com/vi/lMnhQhVmzKs/hqdefault.jpg)](https://www.youtube.com/watch?v=lMnhQhVmzKs "Ver vídeo")
+
+Una vez utilizado, borrar el OPK `adam_v2.0_migrator.opk` ya que no será necesario nunca más.

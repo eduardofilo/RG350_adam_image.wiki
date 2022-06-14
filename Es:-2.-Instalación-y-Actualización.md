@@ -58,3 +58,11 @@ Si se ha estado utilizando la consola con la versión anterior de la imagen, seg
 En el siguiente vídeo se muestra el proceso completo de actualización. **IMPORTANTE**: Los pasos 1 al 6 del vídeo sólo serán necesarios en el caso de que la release que vayamos a instalar incorpore entre sus ficheros una configuración para Py Backup mejorada (`config.ini`).
 
 [![Ver vídeo](https://img.youtube.com/vi/Qih9NzvCCHg/hqdefault.jpg)](https://www.youtube.com/watch?v=Qih9NzvCCHg "Ver vídeo")
+
+## Actualización desde v2.0
+
+La versión 2.0 incluye un cambio importante para facilitar la actualización de futuras versiones. Los savestates de RetroArch y de los emuladores standalone que los soportan se almacenarán ahora en la tarjeta externa, de manera que no se perderán cuando se flashee la tarjeta interna con una nueva versión de la imagen. Los ficheros de configuración sin embargo permanecen en la tarjeta interna ya que forman parte del diseño de la imagen. Los usuarios avanzados que hagan modificaciones a estos ficheros pueden seguir utilizando Py Backup para hacer copias de seguridad y restaurarlos.
+
+Para facilitar la migración especial entre las ramas 1.x y 2.x de la imagen, se ha creado una pequeña utilidad que copia todos los savestates a la nueva estructura de directorios que los mantiene en la tarjeta externa a partir de ahora. Los favoritos de SimpleMenu y los ajustes hechos en cada ROM del emulador elegido para ejecutarlas también son copiados. La uitlidad es el fichero `adam_v2.0_migrator.opk` incluido en la release v2.0. El siguiente vídeo muestra cómo instalar y utilizar esta utilidad.
+
+[![Ver vídeo](https://img.youtube.com/vi/lMnhQhVmzKs/hqdefault.jpg)](https://www.youtube.com/watch?v=lMnhQhVmzKs "Ver vídeo")

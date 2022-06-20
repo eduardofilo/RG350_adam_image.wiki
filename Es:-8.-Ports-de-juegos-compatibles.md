@@ -163,6 +163,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Rock Rain 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Rock%20Rain%202.opk)
 1.    [Rocks'n'Diamonds](https://github.com/a-dekker/repackaged-opks/raw/main/rocksndiamonds.opk)
 1.    [Rookie Hero - 20191120](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/rookiehero_20191120.opk)
+1.    [Rotate Gearux](https://github.com/a-dekker/repackaged-opks/raw/main/RotateGearux.opk)
 1.    [Sabre](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Sabre.opk)
 1.    [SameGoo](https://github.com/a-dekker/repackaged-opks/raw/SameGoo/SameGoo.opk)
 1.    [Sarah-Maries Eierjagd](https://github.com/a-dekker/repackaged-opks/raw/main/eier.opk)

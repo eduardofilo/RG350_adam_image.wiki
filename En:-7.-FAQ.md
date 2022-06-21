@@ -98,7 +98,7 @@ If new chipsets are incorporated into the system in the future, they will be lis
 
 There are several things to keep in mind so that the ROMs are displayed:
 
-1. The format of the external card must be FAT32.
+1. The format of the external card must be FAT32 or exFAT (the exFAT format has recently been supported, so in case of problems it would be better to stick to the more proven FAT32 format).
 2. The ROMs must be found in the appropriate directories for the system to which they belong and which are listed in the table in the [ROMs](#roms) section.
 3. The extensions of the ROMs files must be those indicated in the table in the [ROMs](#roms) section.
 4. To access the list of ROMs of the system that we are interested in, use the navigation shortcuts between systems and groups indicated in the table in the [Controls](#controls) section. Basically they are `B` to go up one level, `A` to go down one level and `Up/Down` to move between the different elements in each level. For example, the following video shows how to get to the list of Game Boy ROMs from the `Applications` section that appears by default after flashing the image.

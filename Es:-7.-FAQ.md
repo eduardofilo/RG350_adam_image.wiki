@@ -148,6 +148,6 @@ $ sudo chmod +x /media/data/local/etc/init.d/S05_loadexfat.sh
 
 ### Q13: ¿Cómo se activa la salida HDMI para poder ver la pantalla de la consola en un televisor?
 
-Realmente no es necesario activar el HDMI, a pesar de la opción que aparece en el menú de opciones de algunas de las últimas versiones de SimpleMenu. Tan sólo hay que encender la consola habiendo conectado previamente el cable entre la consola y el televisor.
+Realmente no es necesario activar el HDMI, a pesar de la opción que aparece en el menú de opciones de algunas de las últimas versiones de SimpleMenu. Tan sólo hay que encender la consola habiendo conectado previamente el cable entre la consola y el televisor. Es decir, hay que conectar el cable **antes** de encender la consola.
 
 El puerto que lleva la consola es de tipo miniHDMI, por lo que será necesario un cable con este tipo de conector en un extremo o utilizar un adaptador.

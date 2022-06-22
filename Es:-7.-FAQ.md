@@ -150,4 +150,10 @@ $ sudo chmod +x /media/data/local/etc/init.d/S05_loadexfat.sh
 
 Realmente no es necesario activar el HDMI, a pesar de la opción que aparece en el menú de opciones de algunas de las últimas versiones de SimpleMenu. Tan sólo hay que encender la consola habiendo conectado previamente el cable entre la consola y el televisor. Es decir, hay que conectar el cable **antes** de encender la consola.
 
-El puerto que lleva la consola es de tipo miniHDMI, por lo que será necesario un cable con este tipo de conector en un extremo o utilizar un adaptador.
+El puerto que lleva la consola es de tipo mini HDMI, por lo que será necesario un cable con este tipo de conector en un extremo o utilizar un adaptador.
+
+Hay que tener en cuenta los siguientes inconvenientes:
+
+* El sonido no está soportado a través del cable, es decir seguirá sonando en el altavoz interno de la consola.
+* La calidad y estabilidad de la imagen es todavía bastante precaria. Se producen fallos de sincronismo sobre todo en las pantallas de transición que hay entre SimpleMenu o GMenu2X y los emuladores.
+* Es posible que algunos emuladores (sobre todo los standalone) tengan problemas para funcionar a la resolución base utilizada por el sistema a través de esta salida.

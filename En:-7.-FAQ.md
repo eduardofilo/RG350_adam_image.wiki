@@ -145,3 +145,9 @@ That we could leave in the directory commented previously with the name `S05_loa
 ```bash
 $ sudo chmod +x /media/data/local/etc/init.d/S05_loadexfat.sh
 ```
+
+### Q13: How do I activate the HDMI output so that I can view the console screen on a TV?
+
+It is not really necessary to activate HDMI, despite the option that appears in the options menu of some of the latest versions of SimpleMenu. You only need to turn on the console after having connected the cable between the console and the TV. In other words, the cable must be connected **before** the console is switched on.
+
+The port on the console is a mini HDMI port, so a cable with a mini HDMI connector on one end or an adapter will be required.

@@ -173,6 +173,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [SDL SLiDing](https://github.com/a-dekker/repackaged-opks/raw/main/SDLSLiDing.opk)
 1.    [SdlZombies](https://github.com/a-dekker/repackaged-opks/raw/main/sdlzombies.opk)
 1.    [Shadow Warrior](https://github.com/a-dekker/repackaged-opks/raw/Shadow-Warrior/Shadow%20Warrior.opk)  - copiar datafiles a `~/.jfsw/sw.grp`
+1.    [Shippy 1984](https://github.com/a-dekker/repackaged-opks/raw/main/shippy1984.opk)
 1.    [Shisen-Seki](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/Shisen-Seki.opk)
 1.    [Shooter Game](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Shooter%20Game.opk)
 1.    [Skull](https://github.com/a-dekker/repackaged-opks/raw/some_more_odbeta_fixed/Skull.opk)

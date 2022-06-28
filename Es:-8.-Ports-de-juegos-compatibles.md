@@ -70,7 +70,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Finite](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Finite.opk)
 1.    [FloboPuyo](https://github.com/a-dekker/repackaged-opks/raw/main/flobopuyo.opk)
 1.    [Flood-It! 320x240](https://github.com/padawin/floodit-clone/files/1366839/floodit.1.2.GCW-ZERO.tar.gz) or [Flood-It! 640x480](https://github.com/a-dekker/repackaged-opks/raw/main/floodit_rg350m.opk)
-1.    [Formido](https://github.com/a-dekker/repackaged-opks/raw/main/formido.opk)
+1.    [Formido](https://github.com/a-dekker/repackaged-opks/raw/main/formido.opk) - Esta versión de Formido sólo funciona a la resolución de 640x480.
 1.    [Free Heroes 2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Free%20Heroes%202.opk)  - copiar datos del juego (todos los ficheros `*.agg`) a `~/.fheroes2/data` y los mapas (todos los ficheros `*.mp2`) a `~/.fheroes/maps`
 1.    [FreeBlocks](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/FreeBlocks.opk)
 1.    [FreeDink](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/freedink.opk) - port de: Dink Smallwood

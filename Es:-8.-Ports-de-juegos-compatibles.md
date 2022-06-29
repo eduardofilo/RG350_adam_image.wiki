@@ -41,6 +41,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Chroma](https://github.com/a-dekker/repackaged-opks/raw/main/chroma.opk)
 1.    [Circuit Dude](http://www.crait.net/download.php?file=CircuitDudeOPK.zip)
 1.    [Circus Linux](https://github.com/a-dekker/repackaged-opks/raw/main/circuslinux.opk)
+1.    [Classic Celeste](https://github.com/a-dekker/repackaged-opks/raw/main/cceleste.opk)
 1.    [Clue, The - aka Der Clou!](https://github.com/a-dekker/repackaged-opks/raw/main/theclue.opk)
 1.    [Color Lines](https://github.com/a-dekker/repackaged-opks/raw/main/colorlines.opk)
 1.    [Commander Genius - 1.8.3-v2](https://github.com/goldmojo/Commander-Genius/releases/download/v1.8.3-v2_rg350/cgenius-1.8.3-v2.opk)

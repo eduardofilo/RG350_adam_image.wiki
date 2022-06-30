@@ -32,7 +32,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Blockrage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockrage.opk)
 1.    [BoulderDash](https://github.com/a-dekker/repackaged-opks/raw/main/boulder.opk)
 1.    [Brickomania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/brickomania.opk)
-1.    [BurgerSpace](https://github.com/a-dekker/repackaged-opks/raw/main/burgerspace.opk)
+1.    [BurgerSpace](https://github.com/a-dekker/repackaged-opks/raw/main/burgerspace.opk) - Sólo funciona a la resolución de 640x480.
 1.    [Cannonball - aka OutRun](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Cannonball.opk)  - copiar datos del juego `TOS OutRun (sitdown/upright, Rev B)` en `~/.cannonball/rom`
 1.    [Cannon Fodder](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Cannonfodder.opk)
 1.    [Cave Story](https://github.com/retrofw/cavestory/releases/download/2020-01-15/cavestory.opk)

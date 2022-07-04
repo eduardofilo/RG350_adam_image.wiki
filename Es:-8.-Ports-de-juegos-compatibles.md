@@ -48,6 +48,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Commander Genius - 1.8.3-v2](https://github.com/goldmojo/Commander-Genius/releases/download/v1.8.3-v2_rg350/cgenius-1.8.3-v2.opk)
 1.    [Coppergreen](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Coppergreen.opk)
 1.    [Cosmo-engine](https://github.com/a-dekker/repackaged-opks/raw/main/cosmo-engine.opk)  - Coloque los datos del juego (todos los archivos COSMO*.*) en `~/.cosmo-engine`
+1.    [Cosmosmash](https://github.com/a-dekker/repackaged-opks/raw/main/cosmosmash.opk)  - Sólo funciona a la resolución de 640x480.
 1.    [Dave Gnukem](https://github.com/a-dekker/repackaged-opks/raw/main/DaveGnukem.opk)
 1.    [Deadly Eye](https://github.com/a-dekker/repackaged-opks/raw/geca_games/DeadlyEye.opk)
 1.    [Defeat Me!](https://github.com/a-dekker/repackaged-opks/raw/main/defeatme.opk)
@@ -77,6 +78,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [FreeBlocks](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/FreeBlocks.opk)
 1.    [FreeDink](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/freedink.opk) - port de: Dink Smallwood
 1.    [FreeDoom](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/FreeDoom.opk)
+1.    [Freedroid Classic](https://github.com/a-dekker/repackaged-opks/raw/main/freedroid.opk)
 1.    [Fruit'Y](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Fruit'Y.opk)
 1.    [Ganbare Natsuki-San!](https://gitlab.com/gameblabla/gameblabla-releases/-/raw/master/opk/gcw0/gnp.opk)
 1.    [Geca Blaster 2](https://github.com/a-dekker/repackaged-opks/raw/geca_games/GecaBlaster2.opk)
@@ -150,7 +152,9 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [OpenXcom Extended](https://github.com/uncletrunks/OXCE-od/releases/download/rel1/oxce-1606633996.opk)
 1.    [Overheated](https://github.com/a-dekker/repackaged-opks/raw/overheated/overheated.opk)
 1.    [Pang](https://github.com/a-dekker/repackaged-opks/raw/main/pang.opk)
+1.    [Panta Vs. Dragon](https://github.com/a-dekker/repackaged-opks/raw/main/PantaVsDragon.opk)
 1.    [Passage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Passage.opk)
+1.    [Pollo Pollo](https://github.com/a-dekker/repackaged-opks/raw/main/PolloPollo.opk)
 1.    [Pop Star](https://github.com/a-dekker/repackaged-opks/raw/main/popstar.opk)
 1.    [Power Manga](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Power%20Manga.opk)
 1.    [Powder](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/POWDER.opk)

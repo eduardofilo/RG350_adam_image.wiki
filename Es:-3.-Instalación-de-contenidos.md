@@ -180,7 +180,7 @@ Los tamaños y hashes indicados son de BIOS que se han comprobado funcionales, p
 |SEGACD|bios/bios_CD_U.bin|131072|`854b9150240a198070150e4566ae1290`|Sí|
 |Intellivision|bios/exec.bin|8192|`62e761035cb657903761800f4437b8af`|Sí|
 |Intellivision|bios/grom.bin|2048|`0cd5946c6473e42e8e4c2137785e427f`|Sí|
-|PC Engine CD|bios/syscard3.pce|262144|`390815d3d1a184a9e73adc91ba55f2bb`|Sí|
+|PC Engine CD|bios/syscard3.pce|262144|`38179df8f4ac870017db21ebcbf53114`|Sí|
 |Commodore Amiga|bios/kick34005.A500|262144|`82a21c1890cae844b3df741f2762d48d`|Sí para Amiga 500 (core RA o uae4all standalone)|
 |Commodore Amiga|bios/kick37175.A500|524288|`dc10d7bdd1b6f450773dfb558477c230`|Sí para Amiga 500+|
 |Commodore Amiga|bios/kick40063.A600|524288|`e40a5dfb3d017ba8779faba30cbd1c8e`|Sí para Amiga 600|

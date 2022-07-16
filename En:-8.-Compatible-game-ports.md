@@ -187,6 +187,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Shooter Game](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Shooter%20Game.opk)
 1.    [Skull](https://github.com/a-dekker/repackaged-opks/raw/some_more_odbeta_fixed/Skull.opk)
 1.    [Slappa!](https://github.com/a-dekker/repackaged-opks/raw/slappa/Slappa!.opk)
+1.    [Slitherlink](https://github.com/glebm/od-slitherlink/releases/download/v1.2/slitherlink-rg350.opk)
 1.    [Snowman](https://github.com/a-dekker/repackaged-opks/raw/snowman/Snowman.opk)
 1.    [Sokoban](https://github.com/a-dekker/repackaged-opks/raw/main/Sokoban.opk)
 1.    [Sonic Robo Blast 2](https://drive.google.com/open?id=1Lgg-sNFN8zPFdkbuk5te2CWc9iUY7rF8)

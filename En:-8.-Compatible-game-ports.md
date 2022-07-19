@@ -10,6 +10,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Abbey of Crime, the - v1.0](https://github.com/Samuel85/Abbey/releases/download/RG350_v1.0/abbey_v1.0.opk)
 1.    [Abu Simbel Profanation Deluxe](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abu%20Simbel%20Profanation%20Deluxe.opk)
 1.    [Abuse SDL](https://github.com/a-dekker/repackaged-opks/raw/main/abuse.opk)
+1.    [Afternoon Stalker](https://github.com/a-dekker/repackaged-opks/raw/main/afternoonstalker.opk) - Only works at a 640x480 resolution.
 1.    [Airball](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Airball.opk)
 1.    [Airstrike](https://github.com/a-dekker/repackaged-opks/raw/main/airstrike.opk)
 1.    [Alert](https://github.com/uncletrunks/alert_od/releases/download/r1/alert-1631805358.opk)
@@ -23,6 +24,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Atomiks](https://github.com/a-dekker/repackaged-opks/raw/main/atomiks.opk)
 1.    [BallOmania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/ballomania.opk)
 1.    [Bathyscaphe - 20191114](https://github.com/RafaVico/RG350_APPREPOSITORY/blob/master/Games/batiscafo_20191114.opk)  - Submarine game
+1.    [Batrachians](https://github.com/a-dekker/repackaged-opks/raw/main/batrachians.opk) - Only works at a 640x480 resolution.
 1.    [Bermuda Syndrome](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Bermuda%20Syndrome.opk)  - copy game data to `~/.bermudasyndrome/DATA`    <details><summary>Music Files</summary><p><br>In order to get music to work within the game...<br>Convert the MIDI (.mid) files to OGG VORBIS (96 Kbps - 22,05 KHz - Stereo) .ogg file format.<br>Change the filenames as outlined in the list below and place in `~/.bermudasyndrome/MUSIC`<br><br>title.mid=> track01.ogg<br>flyaway.mid => track02.ogg<br>jungle1.mid => track03.ogg<br>sadialog.mid => track04.ogg<br>caves.mid => track05.ogg<br>jungle2.mid => track06.ogg<br>darkcave.mid => track07.ogg<br>waterdiv.mid => track08.ogg<br>merian1.mid => track09.ogg<br>telquad.mid => track10.ogg<br>gameover.mid => track11.ogg<br>complete.mid => track12.ogg</p></details>
 1.    [Biniax2](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Biniax2.opk)
 1.    [Blob Wars Metal - Blob Solid](https://drive.google.com/file/d/0BwYi4RGX-HSaZ08xb3QtRjYxTVE/edit)
@@ -163,6 +165,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [PRBOOM+](https://github.com/Ninoh-FOX/PrBoom-plus-for-RG350/releases/download/v0.3bis/prboom+.opk)
 1.    [Prince of Persia](https://github.com/Poligraf/sdl-pop-rg350-stock-od/releases/download/1/prince_rg350_stock_od.opk)
 1.    [Puzzletube](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Puzzletube.opk)
+1.    [Quadrupleback](https://github.com/a-dekker/repackaged-opks/raw/main/quadrupleback.opk) - Only works at a 640x480 resolution.
 1.    [QuarterMaster](https://github.com/hi-ban/quartermaster/releases)
 1.    [Ranita (Frogger like game)](https://www.mediafire.com/file/gd6yw4d3hsd9sxc/Ranita.opk/file)
 1.    [REminiscence - aka Flashback](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/REminiscence.opk)  - copy game data to `~/.REminiscence/data`

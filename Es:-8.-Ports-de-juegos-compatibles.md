@@ -6,6 +6,7 @@ Muchos de los juegos fueron encontrados gracias a los siguientes repositorios de
 Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CRlbPN6IpFPgl?e=ERwRNh) como copia de seguridad adicional. Se pueden descargar por separado o de forma masiva a través de este enlace.
 
 `~/` se refiere al directorio home, es decir `/media/data/local/home/`<br>
+1.    [2048](https://github.com/a-dekker/repackaged-opks/raw/main/2048.opk)
 1.    [Abbaye des Morts - aka Abbey of the Dead](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abbaye%20des%20Morts.opk)
 1.    [Abbey of Crime, the - v1.0](https://github.com/Samuel85/Abbey/releases/download/RG350_v1.0/abbey_v1.0.opk)
 1.    [Abu Simbel Profanation Deluxe](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abu%20Simbel%20Profanation%20Deluxe.opk)
@@ -241,6 +242,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Wizznic](https://github.com/a-dekker/repackaged-opks/raw/main/wizznic.opk)
 1.    [Worship Vector](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Worship%20Vector.opk)
 1.    [X-pired](https://github.com/a-dekker/repackaged-opks/raw/main/Xpired.opk)
+1.    [Xjump](https://github.com/a-dekker/repackaged-opks/raw/main/xjump.opk)
 1.    [XRick](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/XRick%20.opk)
 1.    [Xump](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Xump.opk)
 1.    [Yatka](https://github.com/uncletrunks/yatka/raw/master/yatka-1606088577.opk)  - Tetris klone

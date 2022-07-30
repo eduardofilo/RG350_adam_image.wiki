@@ -4,7 +4,7 @@ Lo siento. Por ahora el flasheo es el único medio disponible. En el pasado, con
 
 ### Q2: ¿Hay algún indicador del nivel de batería?
 
-Desde la versión v1.1, SimpleMenu muestra el nivel de batería en algunos themes (0A and SimUI). También se muestra un indicador de batería cuando se está ejecutando RetroArch y se entra en el menú (`Power` or `Select + X`). Por último, se puede salir a GMenu2X desde SimpleMenu cambiando la opción `Default launcher` a `no` y seleccionando después `Session: quit`.
+Desde la versión v1.1, SimpleMenu muestra el nivel de batería en algunos themes (0A, ComicBook y SimUI). También se muestra un indicador de batería cuando se está ejecutando RetroArch y se entra en el menú (`Power` or `Select + X`). Por último, se puede salir a GMenu2X desde SimpleMenu cambiando la opción `Default launcher` a `no` y seleccionando después `Session: quit`.
 
 ### Q3: ¿Por qué no se conservan los overrides de ajustes en RetroArch?
 

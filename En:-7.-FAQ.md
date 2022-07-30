@@ -4,7 +4,7 @@ I'm sorry. At the moment only the flashing method is available. In the past with
 
 ### Q2: Is there a battery level indicator?
 
-Since version v1.1, SimpleMenu shows battery level on some themes (0A and SimUI). You have also battery level when running RetroArch and entering in the menu (`Power` or `Select + X`). At last, you can exit to GMenu2X from SimpleMenu changing `Default launcher` option to `no` and then selecting `Session: quit`.
+Since version v1.1, SimpleMenu shows battery level on some themes (0A, ComicBook and SimUI). You have also battery level when running RetroArch and entering in the menu (`Power` or `Select + X`). At last, you can exit to GMenu2X from SimpleMenu changing `Default launcher` option to `no` and then selecting `Session: quit`.
 
 ### Q3: Why are the override settings in RetroArch not preserved?
 

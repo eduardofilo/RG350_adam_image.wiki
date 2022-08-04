@@ -34,6 +34,8 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Blockout 2](https://github.com/a-dekker/repackaged-opks/raw/main/blockout2.opk)
 1.    [Blockrage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Blockrage.opk)
 1.    [BlueCube4D](https://github.com/a-dekker/repackaged-opks/raw/main/BlueCube4D.opk)
+1.    [Blues Brothers](https://github.com/a-dekker/repackaged-opks/raw/main/bluesbrothers.opk)
+1.    [Blues Brothers: Jukebox Adventure](https://github.com/a-dekker/repackaged-opks/raw/main/BB-JukeboxAdventure.opk)
 1.    [BoulderDash](https://github.com/a-dekker/repackaged-opks/raw/main/boulder.opk)
 1.    [Brickomania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/brickomania.opk)
 1.    [BurgerSpace](https://github.com/a-dekker/repackaged-opks/raw/main/burgerspace.opk) - Only works at a 640x480 resolution.

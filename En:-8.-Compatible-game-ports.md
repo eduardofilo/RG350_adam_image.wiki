@@ -168,6 +168,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Power Manga](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Power%20Manga.opk)
 1.    [Powder](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/POWDER.opk)
 1.    [PRBOOM+](https://github.com/Ninoh-FOX/PrBoom-plus-for-RG350/releases/download/v0.3bis/prboom+.opk)
+1.    [Prehistorik 2](https://github.com/a-dekker/repackaged-opks/raw/main/prehistorik2.opk)
 1.    [Prince of Persia](https://github.com/Poligraf/sdl-pop-rg350-stock-od/releases/download/1/prince_rg350_stock_od.opk)
 1.    [Puzzletube](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Puzzletube.opk)
 1.    [Quadrupleback](https://github.com/a-dekker/repackaged-opks/raw/main/quadrupleback.opk) - Only works at a 640x480 resolution.

@@ -71,7 +71,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/raw/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)
 1.    [EchoGame](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/echogame.opk)
 1.    [ECWolf](https://github.com/a-dekker/repackaged-opks/raw/main/ecwolf.opk)  - copiar datos del juego a: `~/.ecwolf`
-1.    [EDuke32 - aka Duke Nukem](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/EDuke32.opk)  - copiar datos del juego (`duke3d.grp`) a `~/.eduke32`
+1.    [EDuke32 - aka Duke Nukem](https://github.com/a-dekker/repackaged-opks/raw/main/EDuke32.opk)  - copiar datos del juego (`duke3d.grp`) a `~/.eduke32`
 1.    [Entombed!](https://github.com/a-dekker/repackaged-opks/raw/main/entombed.opk)
 1.    [Escape from Minos](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Escape%20from%20Minos.opk)
 1.    [Evil Australians](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Evil%20Australians.opk)

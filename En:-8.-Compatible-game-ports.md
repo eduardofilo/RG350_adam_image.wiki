@@ -163,6 +163,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Pang](https://github.com/a-dekker/repackaged-opks/raw/main/pang.opk)
 1.    [Panta Vs. Dragon](https://github.com/a-dekker/repackaged-opks/raw/main/PantaVsDragon.opk)
 1.    [Passage](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Passage.opk)
+1.    [Penguin Command](https://github.com/a-dekker/repackaged-opks/raw/main/penguin-command.opk) - Only works at a 640x480 resolution.
 1.    [Pollo Pollo](https://github.com/a-dekker/repackaged-opks/raw/main/PolloPollo.opk)
 1.    [Pop Star](https://github.com/a-dekker/repackaged-opks/raw/main/popstar.opk)
 1.    [Power Manga](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Power%20Manga.opk)

@@ -10,6 +10,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Abbaye des Morts - aka Abbey of the Dead](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abbaye%20des%20Morts.opk)
 1.    [Abbey of Crime, the - v1.0](https://github.com/Samuel85/Abbey/releases/download/RG350_v1.0/abbey_v1.0.opk)
 1.    [Abu Simbel Profanation Deluxe](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Abu%20Simbel%20Profanation%20Deluxe.opk)
+1.    [Addict-a-ball](https://js.mikedx.co.uk/tmaze.opk)
 1.    [Abuse SDL](https://github.com/a-dekker/repackaged-opks/raw/main/abuse.opk)
 1.    [Afternoon Stalker](https://github.com/a-dekker/repackaged-opks/raw/main/afternoonstalker.opk) - Sólo funciona a la resolución de 640x480.
 1.    [Airball](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Airball.opk)
@@ -23,6 +24,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [Arkanoid](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Arkanoid.opk)
 1.    [Art Shot](https://github.com/a-dekker/repackaged-opks/raw/geca_games/ArtShot.opk)
 1.    [Atomiks](https://github.com/a-dekker/repackaged-opks/raw/main/atomiks.opk)
+1.    [Balloon Fight](https://boards.dingoonity.org/gcw-games-and-homebrew/balloon-fight)
 1.    [BallOmania](https://github.com/a-dekker/repackaged-opks/raw/o-mania/ballomania.opk)
 1.    [Bathyscaphe - 20191114](https://github.com/RafaVico/RG350_APPREPOSITORY/blob/master/Games/batiscafo_20191114.opk)  - Juego de submarinos
 1.    [Batrachians](https://github.com/a-dekker/repackaged-opks/raw/main/batrachians.opk) - Sólo funciona a la resolución de 640x480.
@@ -86,6 +88,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [FreeDink](https://rs97.bitgala.xyz/RG-350/localpack/extra_games/freedink.opk) - port de: Dink Smallwood
 1.    [FreeDoom](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/FreeDoom.opk)
 1.    [Freedroid Classic](https://github.com/a-dekker/repackaged-opks/raw/main/freedroid.opk)
+1.    [Frog Squad](https://js.mikedx.co.uk/frogsquad.opk)
 1.    [Fruit'Y](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Fruit'Y.opk)
 1.    [Ganbare Natsuki-San!](https://gitlab.com/gameblabla/gameblabla-releases/-/raw/master/opk/gcw0/gnp.opk)
 1.    [Geca Blaster 2](https://github.com/a-dekker/repackaged-opks/raw/geca_games/GecaBlaster2.opk)
@@ -142,6 +145,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [MineSweeper](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/MineSweeper.opk)
 1.    [MiniSlug](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/MiniSlug.opk)
 1.    [Monochrome Worlds](https://github.com/a-dekker/repackaged-opks/raw/main/monochromeworlds.opk)
+1.    [Mr Bike](https://js.mikedx.co.uk/mrbike.opk)
 1.    [Mr. Drillux](https://github.com/jbanes/rs97-mrdrillux/releases/download/v1.1/mrdrillux.opk)
 1.    [Mr. Sitwell in Turbo WC Magical Adventure](https://github.com/a-dekker/repackaged-opks/raw/geca_games/Sitwell.opk)
 1.    [Mutant Tank Knights](https://github.com/a-dekker/repackaged-opks/raw/main/MutantTankKnights.opk)
@@ -241,6 +245,7 @@ Todos los ports se han subido a [OneDrive](https://1drv.ms/u/s!AhaEVBCD1ThtgV4CR
 1.    [UMG Demo](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/UMG%20Demo.opk)
 1.    [Ur-Quan Masters - aka Start Control II](https://1drv.ms/u/s!AhaEVBCD1ThthzB4GfGIW-KieF3r?e=NvxX00)
 1.    [Vectoroids](https://github.com/a-dekker/repackaged-opks/raw/vectoroids/vectoroids.opk)
+1.    [Vertically Challenged Christmas](https://js.mikedx.co.uk/vcc.opk)
 1.    [Vorton](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Vorton.opk)
 1.    [VVVVVV](https://github.com/jamesofarrell/VVVVVV/releases/download/1.0.0/vvvvvv.opk)  - Colocar [data.zip](https://thelettervsixtim.es/makeandplay/data.zip) en: `~/.local/share/VVVVVV/data.zip`
 1.    [Waternet](https://github.com/a-dekker/repackaged-opks/raw/main/waternet.opk)

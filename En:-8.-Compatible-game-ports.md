@@ -16,6 +16,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Airball](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Airball.opk)
 1.    [Airstrike](https://github.com/a-dekker/repackaged-opks/raw/main/airstrike.opk)
 1.    [Alert](https://github.com/uncletrunks/alert_od/releases/download/r1/alert-1631805358.opk)
+1.    [Alex the Allegator 4](https://github.com/a-dekker/repackaged-opks/raw/main/alex4.opk)
 1.    [Alien Pool](https://github.com/a-dekker/repackaged-opks/raw/main/alienpool.opk)
 1.    [Alter Ego](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Alter%20Ego.opk)
 1.    [Amphetamine](https://github.com/a-dekker/repackaged-opks/raw/main/amphetamine.opk)
@@ -80,6 +81,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Falling Time](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Falling%20Time.opk)
 1.    [Finite](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Finite.opk)
 1.    [Fleshchasmer: The Eve](https://github.com/a-dekker/repackaged-opks/raw/main/fleshchasmer.opk)
+1.    [FLIK O BOMB](http://js.mikedx.co.uk/flik.opk)
 1.    [FloboPuyo](https://github.com/a-dekker/repackaged-opks/raw/main/flobopuyo.opk)
 1.    [Flood-It! 320x240](https://github.com/padawin/floodit-clone/files/1366839/floodit.1.2.GCW-ZERO.tar.gz) or [Flood-It! 640x480](https://github.com/a-dekker/repackaged-opks/raw/main/floodit_rg350m.opk)
 1.    [Formido](https://github.com/a-dekker/repackaged-opks/raw/main/formido.opk) - This version of Formido only works at a 640x480 resolution.
@@ -267,4 +269,5 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Zelda - Mystery of Solarus DX](https://1drv.ms/u/s!AhaEVBCD1ThthUY42vgkTdFbmzaH?e=poElVK)  - display will appear squashed/widescreen on the RG280V
 1.    [Zelda - Mystery of Solarus XD (Parody)](https://1drv.ms/u/s!AhaEVBCD1ThthUUGi3wUS9u0ZfYO?e=IHHdxd)  - display will appear squashed/widescreen on the RG280V
 1.    [Zelda - Navi's Quest - v1.6](https://github.com/a-dekker/repackaged-opks/raw/Zelda-NSQ/Zelda%20-%20Navi's%20Quest%201.6.opk)
+1.    [ZGloom](https://github.com/a-dekker/repackaged-opks/raw/main/ZGloom.opk)
 1.    [Znax](https://github.com/a-dekker/repackaged-opks/raw/main/znax.opk)

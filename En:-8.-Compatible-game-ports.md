@@ -115,6 +115,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Hexen II](https://github.com/JohnnyonFlame/gcw0-hexen2/releases)  - copy game data (Config.cfg, pak0.pak, pak1.pak, PROGS.DAT, PROGS2.DAT, Strings.txt) to `~/.hexen2/data1`
 1.    [Hocoslamfy (Flappy Bird clone)](https://github.com/fgl82/hocoslamfy/releases/download/RG350-1.1/hocoslamfy-od.opk)
 1.    [Homing Fever](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Homing%20Fever.opk)
+1.    [Hurrican](https://github.com/plrguez/hurrican-od/releases/download/od-2022-10-16/hurrican-od.opk)
 1.    [Hydra Castle Labyrinth](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Hydra%20Castle%20Labyrinth.opk)
 1.    [IceBreaker](https://github.com/a-dekker/repackaged-opks/raw/main/icebreaker.opk)
 1.    [Inertia Blast](https://github.com/a-dekker/repackaged-opks/raw/main/inertiablast.opk)

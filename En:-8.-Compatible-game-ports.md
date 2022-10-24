@@ -180,7 +180,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Prince of Persia](https://github.com/Poligraf/sdl-pop-rg350-stock-od/releases/download/1/prince_rg350_stock_od.opk)
 1.    [Puzzletube](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Puzzletube.opk)
 1.    [Quadrupleback](https://github.com/a-dekker/repackaged-opks/raw/main/quadrupleback.opk) - Only works at a 640x480 resolution.
-1.    [Quake 3](https://github.com/plrguez/ioq3-od/releases/download/20221022-od-v0.0.1/quake3-od_perf.opk)
+1.    [Quake 3](https://github.com/plrguez/ioq3-od/releases/download/20221022-od-v0.0.1/quake3-od_perf.opk)  - copy game data (*.pk3 files) to `~/.q3a/baseq3`
 1.    [QuarterMaster](https://github.com/hi-ban/quartermaster/releases)
 1.    [Ranita (Frogger like game)](https://www.mediafire.com/file/gd6yw4d3hsd9sxc/Ranita.opk/file)
 1.    [REminiscence - aka Flashback](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/REminiscence.opk)  - copy game data to `~/.REminiscence/data`

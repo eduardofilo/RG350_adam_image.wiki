@@ -180,6 +180,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Prince of Persia](https://github.com/Poligraf/sdl-pop-rg350-stock-od/releases/download/1/prince_rg350_stock_od.opk)
 1.    [Puzzletube](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Puzzletube.opk)
 1.    [Quadrupleback](https://github.com/a-dekker/repackaged-opks/raw/main/quadrupleback.opk) - Only works at a 640x480 resolution.
+1.    [Quake 3](https://github.com/plrguez/ioq3-od/releases/download/20221022-od-v0.0.1/quake3-od_perf.opk)
 1.    [QuarterMaster](https://github.com/hi-ban/quartermaster/releases)
 1.    [Ranita (Frogger like game)](https://www.mediafire.com/file/gd6yw4d3hsd9sxc/Ranita.opk/file)
 1.    [REminiscence - aka Flashback](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/REminiscence.opk)  - copy game data to `~/.REminiscence/data`
@@ -191,6 +192,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Rocks'n'Diamonds](https://github.com/a-dekker/repackaged-opks/raw/main/rocksndiamonds.opk)
 1.    [Rookie Hero - 20191120](https://github.com/RafaVico/RG350_APPREPOSITORY/raw/master/Games/rookiehero_20191120.opk)
 1.    [Rotate Gearux](https://github.com/a-dekker/repackaged-opks/raw/main/RotateGearux.opk)
+1.    [rRootage](https://github.com/plrguez/rRootage-for-Handhelds/releases/download/2022-10-24-od-v0.0.1/rRootage_20221024.opk)
 1.    [Sabre](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Sabre.opk)
 1.    [SameGoo](https://github.com/a-dekker/repackaged-opks/raw/SameGoo/SameGoo.opk)
 1.    [Sarah-Maries Eierjagd](https://github.com/a-dekker/repackaged-opks/raw/main/eier.opk)

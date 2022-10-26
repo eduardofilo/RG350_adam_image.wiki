@@ -19,6 +19,7 @@ All the ports have been uploaded to [OneDrive](https://1drv.ms/u/s!AhaEVBCD1Thtg
 1.    [Alex the Allegator 4](https://github.com/a-dekker/repackaged-opks/raw/main/alex4.opk)
 1.    [Alien Pool](https://github.com/a-dekker/repackaged-opks/raw/main/alienpool.opk)
 1.    [Alter Ego](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Alter%20Ego.opk)
+1.    [Amoebax](https://github.com/a-dekker/repackaged-opks/raw/main/amoebax.opk)
 1.    [Amphetamine](https://github.com/a-dekker/repackaged-opks/raw/main/amphetamine.opk)
 1.    [Another World](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/AnotherWorld.opk)  - copy game data (MEMLIST.BIN and all BANK* files) to `~/.aw`
 1.    [Apricots](https://github.com/retrogamehandheld/OpenDingux/raw/master/Games%20%26%20Ports/Apricots.opk)

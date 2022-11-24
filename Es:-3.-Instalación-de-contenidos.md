@@ -48,7 +48,7 @@ A continuación se muestra la tabla de los sistemas configurados en SimpleMenu c
 |Atari 2600|roms/A2600|bin, a26, zip, 7z|
 |Atari 5200|roms/A5200|bin, a52, zip, 7z|
 |Atari 7800|roms/A7800|bin, a78, zip, 7z|
-|Inteillivision|roms/INTELLI|int|
+|Intellivision|roms/INTELLI|int|
 |ColecoVision|roms/COLECO|col, cv, bin, rom, zip, 7z|
 |SNK Neo Geo|roms/NEOGEO|zip, 7z|
 |NEC PC Engine|roms/PCE|pce, tg16, cue, zip, 7z|

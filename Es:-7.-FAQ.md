@@ -99,8 +99,8 @@ Si en el futuro nuevos chipsets son incorporados al sistema, aparecerán listado
 Hay varias cosas a tener en cuenta para que las ROMs se visualicen:
 
 1. El formato de la tarjeta externa debe ser FAT32 o exFAT (el formato exFAT se soporta desde hace poco por lo que en caso de problemas sería mejor ajustarse a FAT32 que está más probado).
-2. Las ROMs deben encontrarse en los directorios adecuados para el sistema al que pertenecen y que se encuentran listados en la tabla que hay en la sección [ROMs](#roms).
-3. Las extensiones de los ficheros de las ROMs deben ser las que se indican en la tabla que hay en la sección [ROMs](#roms).
+2. Las ROMs deben encontrarse en los directorios adecuados para el sistema al que pertenecen y que se encuentran listados en la tabla que hay en la sección [ROMs](https://github.com/eduardofilo/RG350_adam_image/wiki/Es:-3.-Instalaci%C3%B3n-de-contenidos#roms).
+3. Las extensiones de los ficheros de las ROMs deben ser las que se indican en la tabla que hay en la sección [ROMs](https://github.com/eduardofilo/RG350_adam_image/wiki/Es:-3.-Instalaci%C3%B3n-de-contenidos#roms).
 4. Para acceder al listado de ROMs del sistema que nos interese ver, hay que utilizar los atajos de navegación entre sistemas y grupos que se indican en la tabla que hay en la sección [Controles](#controles). Básicamente son `B` para subir un nivel, `A` para bajar un nivel y `Arriba/Abajo` para moverse entre los distintos elementos que hay en cada nivel. Por ejemplo en el siguiente vídeo se muestra cómo llegar al listado de ROMs de Game Boy desde la sección `Applications` que aparece de forma predeterminada tras flashear la imagen.
 
 [![Ver vídeo](https://img.youtube.com/vi/0npzNmlPJb0/hqdefault.jpg)](https://www.youtube.com/watch?v=0npzNmlPJb0 "Ver vídeo")

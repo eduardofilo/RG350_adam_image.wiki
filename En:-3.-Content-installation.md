@@ -115,7 +115,7 @@ More details about this process [here](https://github.com/plaidman/rg350p/wiki/s
 
 ### Quake
 
-The four directories configured in this system respect the structure necessary for the different Expansion Paks that are described [here](https://docs.libretro.com/library/tyrquake/#loading-quake-and-expansion-paks). The names of the files (`pak0.pak`, `pak1.pak`, ...) within the different directories cannot be changed, but the previews can be used to distinguish one from the other.
+The four directories configured in this system respect the structure necessary for the different Expansion Paks that are described [here](https://docs.libretro.com/library/tyrquake/#loading-quake-and-expansion-paks). The names of the files (`pak0.pak`, `pak1.pak`, ...) within the different directories cannot be changed, although previews could be used to distinguish one from the other.
 
 Since `pak` files cannot be renamed, they get confused between different games and several appear per game when only `pak0.pak` needs to be launched. A trick commented by @neilswann80 in discussion #177 is applied consisting of creating a link to the file to launch that we can rename. Links have the `fbl` extension and is therefore the extension configured in SimpleMenu. If the Quake directories are populated with their corresponding `pak` files the links for the 4 supported games are automatically generated when the console is booted with the external card installed.
 

@@ -31,7 +31,7 @@ La imagen es un volcado tras realizar una instalación de los siguientes paquete
     * [GMU](https://github.com/plrguez/gmu-odbeta/releases/tag/v0.10.2-rc1-odbeta-20220526). Gracias a [@plrguez](https://github.com/plrguez).
     * [PyBackup](https://github.com/eduardofilo/RG350_py_backup/releases/latest)
 
-Resultado de un proyecto de colaboración del Team RParadise formado por:
+Resultado de un proyecto de colaboración del Team Rparadise formado por:
 
 * [Brumagix Gamer](https://www.youtube.com/channel/UCrdNisYjDd7qI1Zv2ZLwBrQ)
 * [eduardofilo](https://github.com/eduardofilo)

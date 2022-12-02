@@ -31,7 +31,7 @@ The image is a dump after installing the following packages:
     * [GMU](https://github.com/plrguez/gmu-odbeta/releases/tag/v0.10.2-rc1-odbeta-20220526). Thanks to [@plrguez](https://github.com/plrguez).
     * [PyBackup](https://github.com/eduardofilo/RG350_py_backup/releases/latest)
 
-Result of a collaboration project of Team RParadise formed by:
+Result of a collaboration project of Team Rparadise formed by:
 
 * [Brumagix Gamer](https://www.youtube.com/channel/UCrdNisYjDd7qI1Zv2ZLwBrQ)
 * [eduardofilo](https://github.com/eduardofilo)

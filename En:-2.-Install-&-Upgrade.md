@@ -3,8 +3,8 @@
 ## Fresh installation
 
 1. Download the dump file from the [releases section of this repository](https://github.com/eduardofilo/RG350_adam_image/releases/latest) corresponding to your device:
-    * adam_vX.X.img.xz: RG280V, RG280M, RG350/P, RG350M, PocketGo2 v2, RG300X
-    * adam_vX.X_PGv1.img.xz: PocketGo2 v1, GCW-Zero
+    * **adam_vX.X.img.xz**: RG280V, RG280M, RG350/P, RG350M, PocketGo2 v2, RG300X
+    * **adam_vX.X_PGv1.img.xz**: PocketGo2 v1, GCW-Zero
 2. Flash the file (`img.xz`) without decompressing with [Balena Etcher](https://www.balena.io/etcher/) on a microSD card of at least 4GB.
 3. Mount the microSD in a computer. If we just flashed it, depending on the operating system, it may be necessary to remove it from the reader and reinsert it. In Windows, one of the two partitions containing the card will be mounted and the other will give an error. The error is normal since the second partition is Linux type.
 4. Place the kernel suitable to the console model. This can be done in several ways depending on the PC operating system.

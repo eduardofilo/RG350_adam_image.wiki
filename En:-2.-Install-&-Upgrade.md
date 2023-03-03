@@ -25,6 +25,8 @@
 
 ### Linux
 
+For the following procedure to work, the `dialog` program must be installed in the distribution (`sudo apt install dialog` in Debian and derivatives for example).
+
 1. Open a terminal and change the current directory to the path corresponding to partition 1 of the card (we can find out the mount point on our system with the `df` command). From that directory run the command `bash select_kernel.sh`.
 
     ![Linux selector script](images/linux_selector_script.png)

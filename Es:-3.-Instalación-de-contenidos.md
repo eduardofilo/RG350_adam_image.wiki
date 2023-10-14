@@ -49,7 +49,7 @@ A continuación se muestra la tabla de los sistemas configurados en SimpleMenu c
 |Atari 5200|roms/A5200|bin, a52, zip, 7z|
 |Atari 7800|roms/A7800|bin, a78, zip, 7z|
 |Intellivision|roms/INTELLI|int|
-|ColecoVision|roms/COLECO|col, cv, bin, rom, zip, 7z|
+|ColecoVision|roms/COLECO|col, cv, bin, rom, zip, 7z (emulador standalone sólo soporta extensión col)|
 |SNK Neo Geo|roms/NEOGEO|zip, 7z|
 |NEC PC Engine|roms/PCE|pce, tg16, cue, zip, 7z|
 |NEC PC Engine CD|roms/PCECD|pce, tg16, cue, chd, zip, 7z|

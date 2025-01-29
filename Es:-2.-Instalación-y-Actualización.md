@@ -55,6 +55,48 @@ En la primera parte de este vídeo del compañero [Brumagix Gamer](https://www.y
 
 [![Ver vídeo](https://img.youtube.com/vi/NCfoqQ5-Ll8/hqdefault.jpg)](https://www.youtube.com/watch?v=NCfoqQ5-Ll8 "Ver vídeo")
 
+# Cómo flashear en GCW Zero
+
+Guía elaborada por @ValdikSS
+
+Necesitas Linux para esto.
+
+1. Descarga [imagen de la última release PGv1](https://github.com/eduardofilo/RG350_adam_image/releases).
+2. Descomprime el archivo xz: `xz -d adam_v2.1_PGv1.img.xz`, esto generará `adam_v2.1_PGv1.img` en el mismo directorio.
+3. Divide la imagen en MBR, bootloader, partición del sistema y partición de datos:
+    - `dd if=adam_v2.1_PGv1.img bs=512 count=1 of=mbr.bin`
+    - `dd if=adam_v2.1_PGv1.img bs=512 skip=1 count=30 of=bootloader.bin`
+    - `sudo losetup --show -Pf adam_v2.1_PGv1.img`
+    - `sudo cat /dev/loopXp1 > system.bin`, donde `X` es el número de dispositivo del paso anterior con `losetup`.
+    - `sudo cat /dev/loopXp2 > data.bin`, donde `X` es el número de dispositivo del paso con `losetup`.
+    - `sudo losetup -d /dev/loopX`, donde `X` es el número de dispositivo del paso con `losetup`.
+4. Clona el repositorio de [Ingenic-boot](https://github.com/gcwnow/ingenic-boot).
+5. Aplica el siguiente parche o no se podrá compilar:  
+```diff
+diff --git a/source/stage2_cmd_tool/stage2.h b/source/stage2_cmd_tool/stage2.h
+index 54e6ce6..52b9caa 100644
+--- a/source/stage2_cmd_tool/stage2.h
++++ b/source/stage2_cmd_tool/stage2.h
+@@ -148,4 +148,11 @@ enum OPTION
+ 
+ /*-------------------------------------------------------------------------*/
+ 
++int sd_card_init(struct ingenic_dev *ingenic_dev);
++
++int sd_card_program(struct ingenic_dev *ingenic_dev, unsigned int addr,
++                    const char *file_path, int check);
++
++int usb_ingenic_nand_ops(struct ingenic_dev *ingenic_dev, int ops);
++
+ #endif /*__STAGE2_CMD_TOOL_H__ */
+```
+6. Ejecuta `make`.
+7. Mantén presionados SELECT+POWER en la GCW Zero.
+8. Conecta la GCW Zero al PC mediante USB.
+9. Ejecuta `sudo ./ingenic-boot --mbr mbr.bin --boot bootloader.bin --system system.bin --data data.bin`.
+
+Este proceso tardará un tiempo (alrededor de 15 minutos). El nuevo firmware se iniciará automáticamente.
+
 ## Actualización hasta v1.4.2
 
 Si se ha estado utilizando la consola con la versión anterior de la imagen, seguramente nos interese guardar los savestates de las partidas que hayamos jugado y algunos ajustes personales. Así pues, **ANTES** de flashear la última versión de la imagen, conviene hacer backup de algunas de estas cosas. Para facilitar esta tarea se puede utilizar la aplicación `Py Backup` que se describe [aquí](https://github.com/eduardofilo/RG350_py_backup/blob/master/README_es.md) y que viene preconfigurada con los archivos más importantes de los que conviene hacer backup periódicamente.

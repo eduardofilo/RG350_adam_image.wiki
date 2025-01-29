@@ -70,7 +70,7 @@ You need Linux for that.
     - `mkdir m && mount /dev/loopXp1 m`, where `X` is the device number from the previous `losetup` step
     - `sudo mv m/gcw0/* m/` - this will copy gcw0 kernel to the root of system partition
     - `sudo umount m && sync`
-    - `sudo cat /dev/loopXp1 > system.bin`, where `X` is the device number from the previous `losetup` step
+    - `sudo cat /dev/loopXp1 > system.bin`, where `X` is the device number from the `losetup` step
     - `sudo cat /dev/loopXp2 > data.bin`, where `X` is the device number from the `losetup` step
     - `sudo losetup -d /dev/loopX`, where `X` is the device number from the `losetup` step
 4. Git clone [Ingenic-boot](https://github.com/gcwnow/ingenic-boot)

@@ -57,7 +57,7 @@ En la primera parte de este vídeo del compañero [Brumagix Gamer](https://www.y
 
 # Cómo flashear en GCW Zero
 
-Guía elaborada por @ValdikSS
+Guía elaborada por [@ValdikSS](https://github.com/ValdikSS).
 
 Necesitas Linux para esto.
 

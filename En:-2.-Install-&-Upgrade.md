@@ -55,6 +55,48 @@ In the first part of this video from [Retro Game Corps](https://www.youtube.com/
 
 [![See video](https://img.youtube.com/vi/kdIdiQ-dO_Y/hqdefault.jpg)](https://www.youtube.com/watch?v=kdIdiQ-dO_Y "See video")
 
+## How to flash on GCW Zero
+
+Guide by [@ValdikSS](https://github.com/ValdikSS).
+
+You need Linux for that.
+
+1. Download latest [PGv1 Release Image](https://github.com/eduardofilo/RG350_adam_image/releases)
+2. Unpack xz: `xz -d adam_v2.1_PGv1.img.xz`, you'll have `adam_v2.1_PGv1.img` in the same directory
+3. Split image into MBR, bootloader, system partition, data partition:
+    - `dd if=adam_v2.1_PGv1.img bs=512 count=1 of=mbr.bin`
+    - `dd if=adam_v2.1_PGv1.img bs=512 skip=1 count=30 of=bootloader.bin`
+    - `sudo losetup --show -Pf adam_v2.1_PGv1.img`
+    - `sudo cat /dev/loopXp1 > system.bin`, where `X` is the device number from the previous `losetup` step
+    - `sudo cat /dev/loopXp2 > data.bin`, where `X` is the device number from the `losetup` step
+    - `sudo losetup -d /dev/loopX`, where `X` is the device number from the `losetup` step
+4. Git clone [Ingenic-boot](https://github.com/gcwnow/ingenic-boot)
+5. Apply the following patch or it won't compile:  
+```diff
+diff --git a/source/stage2_cmd_tool/stage2.h b/source/stage2_cmd_tool/stage2.h
+index 54e6ce6..52b9caa 100644
+--- a/source/stage2_cmd_tool/stage2.h
++++ b/source/stage2_cmd_tool/stage2.h
+@@ -148,4 +148,11 @@ enum OPTION
+ 
+ /*-------------------------------------------------------------------------*/
+ 
++int sd_card_init(struct ingenic_dev *ingenic_dev);
++
++int sd_card_program(struct ingenic_dev *ingenic_dev, unsigned int addr,
++                    const char *file_path, int check);
++
++int usb_ingenic_nand_ops(struct ingenic_dev *ingenic_dev, int ops);
++
+ #endif /*__STAGE2_CMD_TOOL_H__ */
+```
+6. `make`
+7. Press SELECT+POWER on the GCW Zero
+8. Connect GCW Zero to the PC via USB
+9. Run `sudo ./ingenic-boot --mbr mbr.bin --boot bootloader.bin --system system.bin --data data.bin`
+
+It takes quite some time (around 15 minutes). New firmware would be booted automatically.
+
 ## Upgrade to v1.4.2
 
 If you have been using the console with the previous version of the image, surely we are interested in saving the savestates of the games we have played and some personal settings. So, **BEFORE** flashing the latest version of the image, some of these things should be backed up. To facilitate this task, the `Py Backup` application can be used, which is described [here](https://github.com/eduardofilo/RG350_py_backup/blob/master/README.md) and comes preconfigured with the most important files that should be periodically backed up.

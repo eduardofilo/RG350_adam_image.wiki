@@ -67,6 +67,9 @@ You need Linux for that.
     - `dd if=adam_v2.1_PGv1.img bs=512 count=1 of=mbr.bin`
     - `dd if=adam_v2.1_PGv1.img bs=512 skip=1 count=30 of=bootloader.bin`
     - `sudo losetup --show -Pf adam_v2.1_PGv1.img`
+    - `mkdir m && mount /dev/loopXp1 m`, where `X` is the device number from the previous `losetup` step
+    - `sudo mv m/gcw0/* m/` - this will copy gcw0 kernel to the root of system partition
+    - `sudo umount m && sync`
     - `sudo cat /dev/loopXp1 > system.bin`, where `X` is the device number from the previous `losetup` step
     - `sudo cat /dev/loopXp2 > data.bin`, where `X` is the device number from the `losetup` step
     - `sudo losetup -d /dev/loopX`, where `X` is the device number from the `losetup` step

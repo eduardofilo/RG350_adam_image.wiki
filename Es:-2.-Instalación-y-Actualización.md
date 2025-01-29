@@ -67,7 +67,10 @@ Necesitas Linux para esto.
     - `dd if=adam_v2.1_PGv1.img bs=512 count=1 of=mbr.bin`
     - `dd if=adam_v2.1_PGv1.img bs=512 skip=1 count=30 of=bootloader.bin`
     - `sudo losetup --show -Pf adam_v2.1_PGv1.img`
-    - `sudo cat /dev/loopXp1 > system.bin`, donde `X` es el número de dispositivo del paso anterior con `losetup`.
+    - `mkdir m && mount /dev/loopXp1 m`, donde `X` es el número de dispositivo del paso anterior con `losetup`.
+    - `sudo mv m/gcw0/* m/` - esto copiará el kernel gcw0 a la raíz de la partición system
+    - `sudo umount m && sync`
+    - `sudo cat /dev/loopXp1 > system.bin`, donde `X` es el número de dispositivo del paso con `losetup`.
     - `sudo cat /dev/loopXp2 > data.bin`, donde `X` es el número de dispositivo del paso con `losetup`.
     - `sudo losetup -d /dev/loopX`, donde `X` es el número de dispositivo del paso con `losetup`.
 4. Clona el repositorio de [Ingenic-boot](https://github.com/gcwnow/ingenic-boot).
